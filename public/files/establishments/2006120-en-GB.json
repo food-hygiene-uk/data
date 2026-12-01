@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.molevalley.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "Dungates Lane",
-  "AddressLine3": "Buckland",
-  "AddressLine4": "Betchworth",
+  "Geocode": {
+    "Latitude": "51.23716255",
+    "Longitude": "-0.2471524"
+  },
+  "AddressLine1": "Dungates Lane",
+  "AddressLine2": "Buckland",
+  "AddressLine3": "Betchworth",
   "PostCode": "RH3 7BB",
   "SchemeType": "FHRS",
   "RatingValue": "5",

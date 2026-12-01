@@ -9,21 +9,19 @@
   "LocalAuthorityWebSite": "https://www.dorsetcouncil.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "envhealth@dorsetcouncil.gov.uk",
-  "Geocode": {
-    "Latitude": "50.838185",
-    "Longitude": "-2.525613"
-  },
+  "Geocode": null,
   "AddressLine1": "Hilfield Friary",
+  "AddressLine2": "Hilfield",
   "AddressLine3": "Hilfield",
   "AddressLine4": "Dorset",
   "PostCode": "DT2 7BE",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2024-12-17",
+  "RatingDate": "2026-11-20",
   "Scores": {
     "Hygiene": 0,
-    "Structural": 0,
+    "Structural": 5,
     "ConfidenceInManagement": 5
   }
 }

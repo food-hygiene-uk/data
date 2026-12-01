@@ -9,14 +9,17 @@
   "LocalAuthorityWebSite": "https://www.dorsetcouncil.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "envhealth@dorsetcouncil.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.0043487548828",
+    "Longitude": "-2.3377640247345"
+  },
+  "AddressLine1": "Harrowdene South Street",
+  "AddressLine3": "Kington Magna",
+  "AddressLine4": "Dorset",
+  "PostCode": "SP8 5ET",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2017-11-24",
-  "Scores": {
-    "Hygiene": 0,
-    "Structural": 0,
-    "ConfidenceInManagement": 5
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

@@ -13,13 +13,17 @@
     "Latitude": "51.2324231",
     "Longitude": "-0.2854031"
   },
-  "AddressLine2": "South Lodge",
-  "AddressLine3": "Brockham Green",
-  "AddressLine4": "Brockham",
+  "AddressLine1": " South Lodge",
+  "AddressLine2": "Brockham Green",
+  "AddressLine3": "Brockham",
   "PostCode": "RH3 7JS",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2026-04-28",
-  "Scores": null
+  "RatingValue": "3",
+  "RatingKey": "fhrs_3_en-GB",
+  "RatingDate": "2026-01-15",
+  "Scores": {
+    "Hygiene": 10,
+    "Structural": 10,
+    "ConfidenceInManagement": 10
+  }
 }

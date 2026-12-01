@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.molevalley.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "Reigate Road",
-  "AddressLine3": "Hookwood",
-  "AddressLine4": "Horley",
+  "Geocode": {
+    "Latitude": "51.1676903",
+    "Longitude": "-0.18774185"
+  },
+  "AddressLine1": "Reigate Road",
+  "AddressLine2": "Hookwood",
+  "AddressLine3": "Horley",
   "PostCode": "RH6 0AT",
   "SchemeType": "FHRS",
   "RatingValue": "5",

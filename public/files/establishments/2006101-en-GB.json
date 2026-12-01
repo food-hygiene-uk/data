@@ -9,15 +9,21 @@
   "LocalAuthorityWebSite": "http://www.molevalley.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "The Dolphin Inn",
-  "AddressLine2": "The Street",
-  "AddressLine3": "Betchworth",
-  "AddressLine4": "Surrey",
+  "Geocode": {
+    "Latitude": "51.2337101",
+    "Longitude": "-0.2665329"
+  },
+  "AddressLine1": "The Dolphin Inn  The Street",
+  "AddressLine2": "Betchworth",
+  "AddressLine3": "Surrey",
   "PostCode": "RH3 7DW",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2026-09-09",
-  "Scores": null
+  "RatingValue": "3",
+  "RatingKey": "fhrs_3_en-GB",
+  "RatingDate": "2026-07-28",
+  "Scores": {
+    "Hygiene": 10,
+    "Structural": 10,
+    "ConfidenceInManagement": 10
+  }
 }

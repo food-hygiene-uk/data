@@ -10,17 +10,21 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
   "Geocode": {
-    "Latitude": "51.20346",
-    "Longitude": "-0.404268"
+    "Latitude": "51.2019826",
+    "Longitude": "-0.4043684"
   },
-  "AddressLine1": "Abinger Hatch Hotel",
-  "AddressLine2": "Abinger Lane",
-  "AddressLine3": "Abinger",
-  "AddressLine4": "Dorking",
+  "AddressLine1": "Abinger Hatch Hotel  Abinger Lane",
+  "AddressLine2": "Abinger",
+  "AddressLine3": "Dorking",
+  "AddressLine4": "Surrey",
   "PostCode": "RH5 6HZ",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2026-06-18",
-  "Scores": null
+  "RatingValue": "1",
+  "RatingKey": "fhrs_1_en-GB",
+  "RatingDate": "2026-05-14",
+  "Scores": {
+    "Hygiene": 10,
+    "Structural": 20,
+    "ConfidenceInManagement": 20
+  }
 }

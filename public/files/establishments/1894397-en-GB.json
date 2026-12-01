@@ -9,10 +9,20 @@
   "LocalAuthorityWebSite": "http://www.manchester.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "envhealth@manchester.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "53.485043",
+    "Longitude": "-2.235834"
+  },
+  "AddressLine2": "104 High Street",
+  "AddressLine3": "Manchester",
+  "PostCode": "M4 1HQ",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "0",
+  "RatingKey": "fhrs_0_en-GB",
+  "RatingDate": "2026-10-26",
+  "Scores": {
+    "Hygiene": 25,
+    "Structural": 15,
+    "ConfidenceInManagement": 20
+  }
 }

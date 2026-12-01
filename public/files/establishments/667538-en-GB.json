@@ -9,22 +9,19 @@
   "LocalAuthorityWebSite": "http://www.molevalley.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
-  "Geocode": {
-    "Latitude": "51.212087",
-    "Longitude": "-0.322804"
-  },
-  "AddressLine1": "North Holmwood Cricket Club",
-  "AddressLine2": "Inholms Lane",
-  "AddressLine3": "North Holmwood",
-  "AddressLine4": "Dorking",
+  "Geocode": null,
+  "AddressLine1": "North Holmwood Cricket Club  Inholms Lane",
+  "AddressLine2": "North Holmwood",
+  "AddressLine3": "Dorking",
+  "AddressLine4": "Surrey",
   "PostCode": "RH5 4JH",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2020-02-19",
+  "RatingValue": "3",
+  "RatingKey": "fhrs_3_en-GB",
+  "RatingDate": "2026-10-15",
   "Scores": {
-    "Hygiene": 5,
-    "Structural": 5,
-    "ConfidenceInManagement": 5
+    "Hygiene": 10,
+    "Structural": 10,
+    "ConfidenceInManagement": 10
   }
 }

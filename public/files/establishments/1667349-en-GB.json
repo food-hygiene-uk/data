@@ -9,14 +9,17 @@
   "LocalAuthorityWebSite": "https://www.dorsetcouncil.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "envhealth@dorsetcouncil.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "50.7328556",
+    "Longitude": "-2.0873258"
+  },
+  "AddressLine1": "Dongara Wareham Road",
+  "AddressLine3": "Organford",
+  "AddressLine4": "Dorset",
+  "PostCode": "BH16 6EU",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2023-11-03",
-  "Scores": {
-    "Hygiene": 0,
-    "Structural": 0,
-    "ConfidenceInManagement": 0
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

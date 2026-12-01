@@ -1,6 +1,6 @@
 {
   "FHRSID": 1980960,
-  "BusinessName": "R&J Sweets",
+  "BusinessName": "R&JB Sweets",
   "BusinessType": "Retailers - other",
   "LocalAuthorityBusinessID": "49322",
   "BusinessTypeID": 4613,
@@ -18,8 +18,12 @@
   "AddressLine4": "Dorset",
   "PostCode": "DT5 1AY",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-24",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

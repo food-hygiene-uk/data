@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.molevalley.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "Bell Lane",
-  "AddressLine3": "Fetcham",
-  "AddressLine4": "Leatherhead",
+  "Geocode": {
+    "Latitude": "51.28950865",
+    "Longitude": "-0.35651516"
+  },
+  "AddressLine1": "Bell Lane",
+  "AddressLine2": "Fetcham",
+  "AddressLine3": "Leatherhead",
   "PostCode": "KT22 9ND",
   "SchemeType": "FHRS",
   "RatingValue": "5",

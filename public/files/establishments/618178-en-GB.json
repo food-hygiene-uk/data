@@ -9,11 +9,13 @@
   "LocalAuthorityWebSite": "http://www.molevalley.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "The Wardens Flat Christian Centre",
-  "AddressLine2": "Church Street",
-  "AddressLine3": "Dorking",
-  "AddressLine4": "Surrey",
+  "Geocode": {
+    "Latitude": "51.2323768",
+    "Longitude": "-0.3326312"
+  },
+  "AddressLine1": "The Wardens Flat Christian Centre  Church Street",
+  "AddressLine2": "Dorking",
+  "AddressLine3": "Surrey",
   "PostCode": "RH4 1DW",
   "SchemeType": "FHRS",
   "RatingValue": "5",

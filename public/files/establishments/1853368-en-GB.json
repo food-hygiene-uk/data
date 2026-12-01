@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.molevalley.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "Furlong Road",
-  "AddressLine3": "Westcott",
-  "AddressLine4": "Dorking",
+  "Geocode": {
+    "Latitude": "51.22603889",
+    "Longitude": "-0.36436093"
+  },
+  "AddressLine1": "Furlong Road",
+  "AddressLine2": "Westcott",
+  "AddressLine3": "Dorking",
   "PostCode": "RH4 3PP",
   "SchemeType": "FHRS",
   "RatingValue": "5",

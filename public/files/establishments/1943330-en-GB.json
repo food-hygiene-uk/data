@@ -10,14 +10,18 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
   "Geocode": null,
-  "AddressLine1": "Smith & Western",
-  "AddressLine2": "Boxhill Road",
-  "AddressLine3": "Boxhill",
-  "AddressLine4": "Tadworth",
+  "AddressLine1": "Smith & Western  Boxhill Road",
+  "AddressLine2": "Boxhill",
+  "AddressLine3": "Tadworth",
+  "AddressLine4": "Surrey",
   "PostCode": "KT20 7LB",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2026-05-14",
-  "Scores": null
+  "RatingValue": "1",
+  "RatingKey": "fhrs_1_en-GB",
+  "RatingDate": "2026-04-14",
+  "Scores": {
+    "Hygiene": 15,
+    "Structural": 15,
+    "ConfidenceInManagement": 20
+  }
 }

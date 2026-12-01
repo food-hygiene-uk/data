@@ -9,10 +9,17 @@
   "LocalAuthorityWebSite": "http://www.buckinghamshire.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@buckinghamshire.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.6624685",
+    "Longitude": "-0.7160418"
+  },
+  "AddressLine1": "9 Campion Road",
+  "AddressLine2": "Widmer End",
+  "AddressLine3": "Buckinghamshire",
+  "PostCode": "HP15 6BU",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
   "RatingDate": null,
   "Scores": null
 }

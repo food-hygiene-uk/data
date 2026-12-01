@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.molevalley.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "Guildford Road",
-  "AddressLine3": "Little Bookham",
-  "AddressLine4": "Leatherhead",
+  "Geocode": {
+    "Latitude": "51.27159801",
+    "Longitude": "-0.38259138"
+  },
+  "AddressLine1": " Guildford Road",
+  "AddressLine2": "Little Bookham",
+  "AddressLine3": "Leatherhead",
   "PostCode": "KT23 4HB",
   "SchemeType": "FHRS",
   "RatingValue": "5",

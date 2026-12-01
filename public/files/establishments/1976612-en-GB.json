@@ -10,9 +10,9 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
   "Geocode": null,
-  "AddressLine2": "Wheelers Lane",
-  "AddressLine3": "Brockham",
-  "AddressLine4": "Betchworth",
+  "AddressLine1": "Wheelers Lane",
+  "AddressLine2": "Brockham",
+  "AddressLine3": "Betchworth",
   "PostCode": "RH3 7LA",
   "SchemeType": "FHRS",
   "RatingValue": "4",
@@ -21,6 +21,6 @@
   "Scores": {
     "Hygiene": 0,
     "Structural": 10,
-    "ConfidenceInManagement": 5
+    "ConfidenceInManagement": 0
   }
 }

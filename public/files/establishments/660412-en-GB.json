@@ -13,14 +13,17 @@
     "Latitude": "51.2953866",
     "Longitude": "-0.3267921"
   },
-  "AddressLine1": "Tops Pizza",
-  "AddressLine2": "46a High Street",
-  "AddressLine3": "Leatherhead",
-  "AddressLine4": "Surrey",
+  "AddressLine1": "Tops Pizza  46a High Street",
+  "AddressLine2": "Leatherhead",
+  "AddressLine3": "Surrey",
   "PostCode": "KT22 8AJ",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-09-22",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

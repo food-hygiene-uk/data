@@ -13,14 +13,17 @@
     "Latitude": "51.281647",
     "Longitude": "-0.368316"
   },
-  "AddressLine1": "The Anchor",
-  "AddressLine2": "161 Lower Road",
-  "AddressLine3": "Bookham",
-  "AddressLine4": "Surrey",
+  "AddressLine1": "The Anchor  161 Lower Road",
+  "AddressLine2": "Bookham",
+  "AddressLine3": "Surrey",
   "PostCode": "KT23 4AH",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-05",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

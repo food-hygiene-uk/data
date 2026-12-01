@@ -1,6 +1,6 @@
 {
   "FHRSID": 1985113,
-  "BusinessName": "Mel   Milis",
+  "BusinessName": "Mel & Milis",
   "BusinessType": "Retailers - other",
   "LocalAuthorityBusinessID": "403210",
   "BusinessTypeID": 4613,
@@ -16,8 +16,12 @@
   "AddressLine4": "Flintshire",
   "PostCode": "CH8 9DX",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_ratingawaited_cy-gb",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_cy-gb",
+  "RatingDate": "2026-11-11",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

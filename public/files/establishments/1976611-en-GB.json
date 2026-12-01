@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.molevalley.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "Griffin Way",
-  "AddressLine3": "Great Bookham",
-  "AddressLine4": "Leatherhead",
+  "Geocode": {
+    "Latitude": "51.2766393",
+    "Longitude": "-0.3754209"
+  },
+  "AddressLine1": "Griffin Way",
+  "AddressLine2": "Great Bookham",
+  "AddressLine3": "Leatherhead",
   "PostCode": "KT23 4JJ",
   "SchemeType": "FHRS",
   "RatingValue": "5",

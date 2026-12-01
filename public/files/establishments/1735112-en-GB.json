@@ -9,11 +9,13 @@
   "LocalAuthorityWebSite": "http://www.molevalley.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "West Ashtead Primary School",
-  "AddressLine2": "Taleworth Road",
-  "AddressLine3": "Ashtead",
-  "AddressLine4": "Surrey",
+  "Geocode": {
+    "Latitude": "51.3038424",
+    "Longitude": "-0.3082074"
+  },
+  "AddressLine1": "West Ashtead Primary School  Taleworth Road",
+  "AddressLine2": "Ashtead",
+  "AddressLine3": "Surrey",
   "PostCode": "KT21 2PX",
   "SchemeType": "FHRS",
   "RatingValue": "5",

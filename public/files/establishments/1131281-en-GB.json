@@ -9,15 +9,18 @@
   "LocalAuthorityWebSite": "http://www.molevalley.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "Station Road",
-  "AddressLine3": "Betchworth",
-  "AddressLine4": "Surrey",
+  "Geocode": {
+    "Latitude": "51.24089459",
+    "Longitude": "-0.26874969"
+  },
+  "AddressLine1": " Station Road",
+  "AddressLine2": "Betchworth",
+  "AddressLine3": "Surrey",
   "PostCode": "RH3 7DF",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2026-04-17",
+  "RatingDate": "2026-05-20",
   "Scores": {
     "Hygiene": 0,
     "Structural": 0,

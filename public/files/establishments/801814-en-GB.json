@@ -9,10 +9,14 @@
   "LocalAuthorityWebSite": "http://www.molevalley.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Env.health@molevalley.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "Reigate Road",
-  "AddressLine3": "Buckland",
-  "AddressLine4": "Betchworth",
+  "Geocode": {
+    "Latitude": "51.24319377",
+    "Longitude": "-0.23991992"
+  },
+  "AddressLine1": " Reigate Road",
+  "AddressLine2": "Buckland",
+  "AddressLine3": "Betchworth",
+  "AddressLine4": "Surrey",
   "PostCode": "RH3 7BG",
   "SchemeType": "FHRS",
   "RatingValue": "5",
