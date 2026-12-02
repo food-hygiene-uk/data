@@ -9,20 +9,14 @@
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": {
-    "Latitude": "51.546912",
-    "Longitude": "-0.274322"
-  },
+  "Geocode": null,
   "AddressLine1": "52 Harrow Road",
-  "AddressLine2": "Wembley",
+  "AddressLine3": "Wembley",
+  "AddressLine4": "Brent",
   "PostCode": "HA9 6PL",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2023-06-21",
-  "Scores": {
-    "Hygiene": 0,
-    "Structural": 0,
-    "ConfidenceInManagement": 5
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Bay Tree House",
-  "AddressLine2": "1 Brinkburn Gardens",
+  "Geocode": {
+    "Latitude": "51.5956039",
+    "Longitude": "-0.2753564"
+  },
+  "AddressLine1": "1 Brinkburn Gardens",
   "AddressLine3": "Edgware",
+  "AddressLine4": "Brent",
   "PostCode": "HA8 5PL",
   "SchemeType": "FHRS",
   "RatingValue": "5",

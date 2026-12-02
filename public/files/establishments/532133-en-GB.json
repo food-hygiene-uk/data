@@ -9,20 +9,14 @@
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": {
-    "Latitude": "51.53881",
-    "Longitude": "-0.194857"
-  },
+  "Geocode": null,
   "AddressLine1": "113 Kilburn High Road",
-  "AddressLine2": "London",
+  "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW6 6JH",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2022-11-30",
-  "Scores": {
-    "Hygiene": 5,
-    "Structural": 5,
-    "ConfidenceInManagement": 5
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

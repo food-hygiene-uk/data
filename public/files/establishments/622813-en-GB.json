@@ -1,6 +1,6 @@
 {
   "FHRSID": 622813,
-  "BusinessName": "Dolphins",
+  "BusinessName": "Dolphin's Fish & Chips - Kebab",
   "BusinessType": "Takeaway/sandwich shop",
   "LocalAuthorityBusinessID": "134601",
   "BusinessTypeID": 7844,
@@ -17,8 +17,12 @@
   "AddressLine3": "Bournemouth",
   "PostCode": "BH6 3DJ",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-19",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 0,
+    "ConfidenceInManagement": 5
+  }
 }

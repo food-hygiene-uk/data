@@ -9,11 +9,13 @@
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "School Kitchen",
-  "AddressLine2": "Convent Of Jesus & Mary Infant & Nursery School",
-  "AddressLine3": "Park Avenue",
-  "AddressLine4": "London",
+  "Geocode": {
+    "Latitude": "51.5479088",
+    "Longitude": "-0.2270986"
+  },
+  "AddressLine1": "School Kitchen Convent Of Jesus & Mary Infant School 21 Park Avenue",
+  "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW2 5AN",
   "SchemeType": "FHRS",
   "RatingValue": "5",

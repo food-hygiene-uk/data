@@ -1,26 +1,27 @@
 {
   "FHRSID": 532999,
   "BusinessName": "Redemption Roasters",
-  "BusinessType": "Retailers - other",
+  "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "35288",
-  "BusinessTypeID": 4613,
+  "BusinessTypeID": 1,
   "LocalAuthorityCode": "504",
   "LocalAuthorityName": "Brent",
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": {
-    "Latitude": "51.563754",
-    "Longitude": "-0.3000805"
-  },
-  "AddressLine1": "7 QUAD ROAD",
+  "Geocode": null,
+  "AddressLine1": "7 Quad Road",
   "AddressLine2": "East Lane Business Park",
-  "AddressLine3": "East Lane",
-  "AddressLine4": "Wembley",
+  "AddressLine3": "Wembley",
+  "AddressLine4": "Brent",
   "PostCode": "HA9 7NE",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "3",
+  "RatingKey": "fhrs_3_en-GB",
+  "RatingDate": "2019-03-21",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 10,
+    "ConfidenceInManagement": 10
+  }
 }

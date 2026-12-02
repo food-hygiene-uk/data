@@ -10,19 +10,16 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
   "Geocode": {
-    "Latitude": "51.572285",
-    "Longitude": "-0.294429"
+    "Latitude": "51.5723497",
+    "Longitude": "-0.2944348"
   },
   "AddressLine1": "266 Preston Road",
-  "AddressLine2": "Harrow",
+  "AddressLine3": "Harrow",
+  "AddressLine4": "Brent",
   "PostCode": "HA3 0PY",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2023-01-16",
-  "Scores": {
-    "Hygiene": 5,
-    "Structural": 5,
-    "ConfidenceInManagement": 5
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

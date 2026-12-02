@@ -10,21 +10,16 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
   "Geocode": {
-    "Latitude": "51.571979",
-    "Longitude": "-0.300603"
+    "Latitude": "51.5713476",
+    "Longitude": "-0.2997395"
   },
-  "AddressLine1": "School Kitchen",
-  "AddressLine2": "Preston Park Primary School",
-  "AddressLine3": "College Road",
-  "AddressLine4": "Wembley",
+  "AddressLine1": "School Kitchen Preston Park Primary School College Road",
+  "AddressLine3": "Wembley",
+  "AddressLine4": "Brent",
   "PostCode": "HA9 8RJ",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2026-02-12",
-  "Scores": {
-    "Hygiene": 0,
-    "Structural": 0,
-    "ConfidenceInManagement": 5
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

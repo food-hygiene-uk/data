@@ -10,19 +10,16 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
   "Geocode": {
-    "Latitude": "51.542789",
-    "Longitude": "-0.254014"
+    "Latitude": "51.5422204",
+    "Longitude": "-0.25436"
   },
   "AddressLine1": "2 Church Road",
-  "AddressLine2": "London",
+  "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW10 9PX",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2026-01-16",
-  "Scores": {
-    "Hygiene": 0,
-    "Structural": 0,
-    "ConfidenceInManagement": 0
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

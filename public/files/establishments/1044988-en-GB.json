@@ -9,9 +9,13 @@
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Barretts Green Road",
-  "AddressLine2": "London",
+  "Geocode": {
+    "Latitude": "51.5339459",
+    "Longitude": "-0.2621456"
+  },
+  "AddressLine1": "Crown Cafe Barretts Green Road",
+  "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW10 7AE",
   "SchemeType": "FHRS",
   "RatingValue": "5",

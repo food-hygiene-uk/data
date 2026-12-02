@@ -10,21 +10,17 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
   "Geocode": {
-    "Latitude": "51.551152",
-    "Longitude": "-0.261252"
+    "Latitude": "51.55133",
+    "Longitude": "-0.2610357"
   },
-  "AddressLine1": "Brentfield Newsagents",
-  "AddressLine2": "242 North Circular Road",
-  "AddressLine3": "Stonebridge",
-  "AddressLine4": "London",
+  "AddressLine1": "Brentfield Newsagents 242 North Circular Road",
+  "AddressLine2": "Stonebridge",
+  "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW10 0JU",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2024-05-23",
-  "Scores": {
-    "Hygiene": 5,
-    "Structural": 0,
-    "ConfidenceInManagement": 5
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

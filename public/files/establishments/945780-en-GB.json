@@ -10,15 +10,20 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
   "Geocode": {
-    "Latitude": "51.54767",
-    "Longitude": "-0.235236"
+    "Latitude": "51.5476455",
+    "Longitude": "-0.2353046"
   },
   "AddressLine1": "180 High Road",
-  "AddressLine2": "London",
+  "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW10 2PB",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2025-05-30",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 10,
+    "ConfidenceInManagement": 5
+  }
 }

@@ -1,29 +1,25 @@
 {
   "FHRSID": 532978,
   "BusinessName": "Harlesden Baptist Church",
-  "BusinessType": "Other catering premises",
+  "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "33680",
-  "BusinessTypeID": 7841,
+  "BusinessTypeID": 1,
   "LocalAuthorityCode": "504",
   "LocalAuthorityName": "Brent",
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
   "Geocode": {
-    "Latitude": "51.535629",
-    "Longitude": "-0.250856"
+    "Latitude": "51.5355351",
+    "Longitude": "-0.2510831"
   },
-  "AddressLine1": "HARLESDEN BAPTIST CHURCH",
-  "AddressLine2": "27 Acton Lane",
+  "AddressLine1": "Harlesden Baptist Church 27 Acton Lane",
   "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW10 8UX",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2024-12-23",
-  "Scores": {
-    "Hygiene": 5,
-    "Structural": 5,
-    "ConfidenceInManagement": 5
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

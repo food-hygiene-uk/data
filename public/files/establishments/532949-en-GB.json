@@ -10,20 +10,16 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
   "Geocode": {
-    "Latitude": "51.597288",
-    "Longitude": "-0.264053"
+    "Latitude": "51.5970064",
+    "Longitude": "-0.2637234"
   },
-  "AddressLine1": "1 Holmstall Parade",
-  "AddressLine2": "Burnt Oak Broadway",
+  "AddressLine1": "1 Holmstall Parade Burnt Oak Broadway",
   "AddressLine3": "Edgware",
+  "AddressLine4": "Brent",
   "PostCode": "HA8 5HX",
   "SchemeType": "FHRS",
-  "RatingValue": "4",
-  "RatingKey": "fhrs_4_en-GB",
-  "RatingDate": "2024-04-17",
-  "Scores": {
-    "Hygiene": 5,
-    "Structural": 5,
-    "ConfidenceInManagement": 10
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

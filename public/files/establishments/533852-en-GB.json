@@ -10,20 +10,17 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
   "Geocode": {
-    "Latitude": "51.565792",
-    "Longitude": "-0.225834"
+    "Latitude": "51.5657933",
+    "Longitude": "-0.2257824"
   },
   "AddressLine1": "383 Edgware Road",
   "AddressLine2": "Cricklewood",
   "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW2 6LD",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2022-11-22",
-  "Scores": {
-    "Hygiene": 0,
-    "Structural": 0,
-    "ConfidenceInManagement": 0
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

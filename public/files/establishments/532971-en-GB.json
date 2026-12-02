@@ -10,19 +10,20 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
   "Geocode": {
-    "Latitude": "51.539719",
-    "Longitude": "-0.252531"
+    "Latitude": "51.5397311",
+    "Longitude": "-0.2526527"
   },
   "AddressLine1": "98 Craven Park Road",
-  "AddressLine2": "London",
+  "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW10 4AG",
   "SchemeType": "FHRS",
-  "RatingValue": "3",
-  "RatingKey": "fhrs_3_en-GB",
-  "RatingDate": "2024-08-06",
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2026-09-28",
   "Scores": {
-    "Hygiene": 10,
+    "Hygiene": 5,
     "Structural": 10,
-    "ConfidenceInManagement": 10
+    "ConfidenceInManagement": 5
   }
 }

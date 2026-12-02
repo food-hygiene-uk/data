@@ -9,11 +9,13 @@
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "G144",
-  "AddressLine2": "Oxgate House",
-  "AddressLine3": "Oxgate Lane",
-  "AddressLine4": "London",
+  "Geocode": {
+    "Latitude": "51.5683257",
+    "Longitude": "-0.2321047"
+  },
+  "AddressLine1": "G144 Oxgate House Oxgate Lane",
+  "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW2 7FT",
   "SchemeType": "FHRS",
   "RatingValue": "5",

@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Braintcroft E-Act Primary School",
-  "AddressLine2": "Warren Road",
+  "Geocode": {
+    "Latitude": "51.5645401",
+    "Longitude": "-0.2447176"
+  },
+  "AddressLine1": "School Kitchen Braintcroft Primary School Warren Road",
   "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW2 7LL",
   "SchemeType": "FHRS",
   "RatingValue": "5",

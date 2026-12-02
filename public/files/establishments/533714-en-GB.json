@@ -10,20 +10,16 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
   "Geocode": {
-    "Latitude": "51.554637",
-    "Longitude": "-0.250127"
+    "Latitude": "51.554022",
+    "Longitude": "-0.2497534"
   },
-  "AddressLine1": "NEASDEN STATION",
-  "AddressLine2": "Neasden Lane",
+  "AddressLine1": "Neasden Station Neasden Lane",
   "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW10 1PH",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2022-06-27",
-  "Scores": {
-    "Hygiene": 0,
-    "Structural": 5,
-    "ConfidenceInManagement": 0
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

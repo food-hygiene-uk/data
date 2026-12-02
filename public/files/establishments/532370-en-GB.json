@@ -1,29 +1,25 @@
 {
   "FHRSID": 532370,
   "BusinessName": "Sea Cadet Corps",
-  "BusinessType": "Other catering premises",
+  "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "1800",
-  "BusinessTypeID": 7841,
+  "BusinessTypeID": 1,
   "LocalAuthorityCode": "504",
   "LocalAuthorityName": "Brent",
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
   "Geocode": {
-    "Latitude": "51.565816",
-    "Longitude": "-0.259899"
+    "Latitude": "51.5683395",
+    "Longitude": "-0.2577167"
   },
-  "AddressLine1": "Sea Cadet Corps Building Welsh Harp",
-  "AddressLine2": "Birchen Grove",
+  "AddressLine1": "Sea Cadet Corps Building Welsh Harp Birchen Grove",
   "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW9 8SA",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2026-05-01",
-  "Scores": {
-    "Hygiene": 0,
-    "Structural": 5,
-    "ConfidenceInManagement": 0
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

@@ -1,29 +1,22 @@
 {
   "FHRSID": 532080,
-  "BusinessName": "Elmwood Tennis Club Pavilion",
-  "BusinessType": "Other catering premises",
+  "BusinessName": "Elmwood Tennis Club",
+  "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "13347",
-  "BusinessTypeID": 7841,
+  "BusinessTypeID": 1,
   "LocalAuthorityCode": "504",
   "LocalAuthorityName": "Brent",
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": {
-    "Latitude": "51.534924",
-    "Longitude": "-0.23198"
-  },
-  "AddressLine1": "ELMWOOD TENNIS CLUB PAVILION",
-  "AddressLine2": "Holland Road",
+  "Geocode": null,
+  "AddressLine1": "Elmwood Tennis Club Pavilion Holland Road",
   "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW10 5AJ",
   "SchemeType": "FHRS",
-  "RatingValue": "4",
-  "RatingKey": "fhrs_4_en-GB",
-  "RatingDate": "2025-02-26",
-  "Scores": {
-    "Hygiene": 5,
-    "Structural": 5,
-    "ConfidenceInManagement": 10
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

@@ -9,10 +9,14 @@
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "325-327 Kilburn High Road",
-  "AddressLine2": "London",
-  "PostCode": "NW6 7PX",
+  "Geocode": {
+    "Latitude": "51.5446409",
+    "Longitude": "-0.2014535"
+  },
+  "AddressLine1": "325 - 327 Kilburn High Road",
+  "AddressLine3": "London",
+  "AddressLine4": "Brent",
+  "PostCode": "NW6 7PY",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

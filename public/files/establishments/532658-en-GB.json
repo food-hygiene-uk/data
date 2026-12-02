@@ -1,29 +1,25 @@
 {
   "FHRSID": 532658,
   "BusinessName": "Legionnaire Club",
-  "BusinessType": "Other catering premises",
+  "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "24357",
-  "BusinessTypeID": 7841,
+  "BusinessTypeID": 1,
   "LocalAuthorityCode": "504",
   "LocalAuthorityName": "Brent",
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
   "Geocode": {
-    "Latitude": "51.550236",
-    "Longitude": "-0.238469"
+    "Latitude": "51.5503315",
+    "Longitude": "-0.2398848"
   },
-  "AddressLine1": "LEGIONNAIRE CLUB",
-  "AddressLine2": "206 Villiers Road",
+  "AddressLine1": "Legionnaire Club 206 Villiers Road",
   "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW2 5PU",
   "SchemeType": "FHRS",
-  "RatingValue": "3",
-  "RatingKey": "fhrs_3_en-GB",
-  "RatingDate": "2024-09-25",
-  "Scores": {
-    "Hygiene": 5,
-    "Structural": 10,
-    "ConfidenceInManagement": 10
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

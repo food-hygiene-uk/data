@@ -1,29 +1,22 @@
 {
   "FHRSID": 533075,
   "BusinessName": "Fawood Children Centre",
-  "BusinessType": "Hospitals/Childcare/Caring Premises",
+  "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "42676",
-  "BusinessTypeID": 5,
+  "BusinessTypeID": 1,
   "LocalAuthorityCode": "504",
   "LocalAuthorityName": "Brent",
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": {
-    "Latitude": "51.542237",
-    "Longitude": "-0.261044"
-  },
-  "AddressLine1": "Fawood Children Centre",
-  "AddressLine2": "35 Fawood Avenue",
+  "Geocode": null,
+  "AddressLine1": "Fawood Children's Centre 35 Fawood Avenue",
   "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW10 8DX",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2026-04-15",
-  "Scores": {
-    "Hygiene": 0,
-    "Structural": 0,
-    "ConfidenceInManagement": 0
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

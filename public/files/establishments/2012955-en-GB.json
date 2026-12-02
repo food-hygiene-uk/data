@@ -9,9 +9,14 @@
   "LocalAuthorityWebSite": "http://www.leeds.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.safety@leeds.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Arena Way",
-  "AddressLine2": "Leeds",
+  "Geocode": {
+    "Latitude": "53.8034795",
+    "Longitude": "-1.5422245"
+  },
+  "AddressLine1": "Management Offices",
+  "AddressLine2": "First Direct Arena",
+  "AddressLine3": "Arena Way",
+  "AddressLine4": "Leeds",
   "PostCode": "LS2 8BY",
   "SchemeType": "FHRS",
   "RatingValue": "5",

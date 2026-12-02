@@ -14,12 +14,16 @@
     "Longitude": "-0.277686"
   },
   "AddressLine1": "497 Kingsbury Road",
-  "AddressLine2": "Kingsbury",
   "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW9 9ED",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "1",
+  "RatingKey": "fhrs_1_en-GB",
+  "RatingDate": "2026-09-29",
+  "Scores": {
+    "Hygiene": 10,
+    "Structural": 20,
+    "ConfidenceInManagement": 20
+  }
 }

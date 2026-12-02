@@ -9,11 +9,14 @@
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "WEMBLEY STADIUM",
-  "AddressLine2": "Olympic Way",
+  "Geocode": {
+    "Latitude": "51.5566939",
+    "Longitude": "-0.2796425"
+  },
+  "AddressLine1": "Wembley National Stadium Olympic Way",
   "AddressLine3": "Wembley",
-  "PostCode": "HA9 0ND",
+  "AddressLine4": "Brent",
+  "PostCode": "HA9 0WS",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

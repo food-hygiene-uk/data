@@ -1,13 +1,13 @@
 {
   "FHRSID": 2013928,
-  "BusinessName": "Kandy express",
+  "BusinessName": "Queens store",
   "BusinessType": "Retailers - other",
   "LocalAuthorityBusinessID": "106205",
   "BusinessTypeID": 4613,
   "LocalAuthorityCode": "414",
   "LocalAuthorityName": "Liverpool",
   "LocalAuthorityWebSite": "http://www.liverpool.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmental.health@liverpool.gov.uk",
   "Geocode": {
     "Latitude": "53.4239333",
@@ -17,8 +17,12 @@
   "AddressLine3": "Liverpool",
   "PostCode": "L5 6PU",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2026-11-03",
+  "Scores": {
+    "Hygiene": 10,
+    "Structural": 5,
+    "ConfidenceInManagement": 0
+  }
 }

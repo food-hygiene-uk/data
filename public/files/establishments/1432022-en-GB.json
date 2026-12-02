@@ -13,13 +13,17 @@
     "Latitude": "51.5467528",
     "Longitude": "-0.2972377"
   },
-  "AddressLine1": "Unit 24",
-  "AddressLine2": "87 Ealing Road",
+  "AddressLine1": "Unit 24 87 Ealing Road",
   "AddressLine3": "Wembley",
+  "AddressLine4": "Brent",
   "PostCode": "HA0 4BD",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2026-05-22",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 10,
+    "ConfidenceInManagement": 5
+  }
 }

@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Gladstone Park Primary School",
-  "AddressLine2": "Sherrick Green Road",
+  "Geocode": {
+    "Latitude": "51.5522072",
+    "Longitude": "-0.2336532"
+  },
+  "AddressLine1": "Children Making A Change Gladstone Park Primary School Sherrick Green Road",
   "AddressLine3": "London",
+  "AddressLine4": "Brent",
   "PostCode": "NW10 1LB",
   "SchemeType": "FHRS",
   "RatingValue": "5",

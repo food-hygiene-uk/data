@@ -10,15 +10,20 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
   "Geocode": {
-    "Latitude": "51.552283",
-    "Longitude": "-0.297889"
+    "Latitude": "51.5522564",
+    "Longitude": "-0.2978689"
   },
   "AddressLine1": "556 High Road",
-  "AddressLine2": "Wembley",
+  "AddressLine3": "Wembley",
+  "AddressLine4": "Brent",
   "PostCode": "HA0 2AA",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "3",
+  "RatingKey": "fhrs_3_en-GB",
+  "RatingDate": "2026-08-20",
+  "Scores": {
+    "Hygiene": 10,
+    "Structural": 10,
+    "ConfidenceInManagement": 10
+  }
 }

@@ -1,30 +1,25 @@
 {
   "FHRSID": 533568,
   "BusinessName": "Eelaptheeswarar Aalayam",
-  "BusinessType": "Other catering premises",
+  "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "70442",
-  "BusinessTypeID": 7841,
+  "BusinessTypeID": 1,
   "LocalAuthorityCode": "504",
   "LocalAuthorityName": "Brent",
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
   "Geocode": {
-    "Latitude": "51.550188",
-    "Longitude": "-0.296684"
+    "Latitude": "51.5501968",
+    "Longitude": "-0.2978447"
   },
-  "AddressLine1": "Ground Floor",
-  "AddressLine2": "Pavitt Hall",
-  "AddressLine3": "Union Road",
-  "AddressLine4": "Wembley",
+  "AddressLine1": "Ground Floor Pavitt Hall Union Road",
+  "AddressLine3": "Wembley",
+  "AddressLine4": "Brent",
   "PostCode": "HA0 4AU",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2026-02-24",
-  "Scores": {
-    "Hygiene": 5,
-    "Structural": 5,
-    "ConfidenceInManagement": 5
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

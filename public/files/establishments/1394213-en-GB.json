@@ -9,7 +9,14 @@
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.538531",
+    "Longitude": "-0.2859224"
+  },
+  "AddressLine1": "Motzen House 264 Water Road",
+  "AddressLine3": "Wembley",
+  "AddressLine4": "Brent",
+  "PostCode": "HA0 1HX",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",
