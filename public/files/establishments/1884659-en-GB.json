@@ -10,17 +10,21 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "requestinformation@northdevon.gov.uk",
   "Geocode": {
-    "Latitude": "51.06814032",
-    "Longitude": "-4.0976541"
+    "Latitude": "51.0702409",
+    "Longitude": "-4.098197"
   },
-  "AddressLine1": "Claypits Road",
-  "AddressLine2": "Roundswell",
-  "AddressLine3": "BARNSTAPLE",
-  "AddressLine4": "Devon",
+  "AddressLine1": "Roundswell Community Primary Academy",
+  "AddressLine2": "Claypits Road",
+  "AddressLine3": "Roundswell",
+  "AddressLine4": "BARNSTAPLE",
   "PostCode": "EX31 3WJ",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2026-01-16",
+  "Scores": {
+    "Hygiene": 10,
+    "Structural": 0,
+    "ConfidenceInManagement": 10
+  }
 }

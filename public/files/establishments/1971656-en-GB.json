@@ -10,13 +10,17 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food@barnsley.gov.uk",
   "Geocode": null,
-  "AddressLine1": "Acorn Centre (Ph3) Unit GF1",
+  "AddressLine1": "Acorn Centre",
   "AddressLine2": "High Street",
-  "AddressLine4": "Grimethorpe Barnsley",
+  "AddressLine4": "Grimethorpe",
   "PostCode": "S72 7BD",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-30",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

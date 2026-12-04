@@ -9,12 +9,14 @@
   "LocalAuthorityWebSite": "http://www.somerset.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "somersetenquiries@somerset.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.2041539",
+    "Longitude": "-2.6471777"
+  },
   "AddressLine1": "East Somerset Way Service Station Mercury",
   "AddressLine2": "Wm Morrisons Supermarkets Plc",
   "AddressLine3": "East Somerset Way",
   "AddressLine4": "Wells",
-  "PostCode": "BA5 1SQ",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

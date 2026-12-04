@@ -7,19 +7,23 @@
   "LocalAuthorityCode": "556",
   "LocalAuthorityName": "Cardiff",
   "LocalAuthorityWebSite": "https://www.srs.wales/en/Environmental-Health/Food-Hygiene-Standards/Food.aspx",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "FoodSafetyCardiff-SRSWales@valeofglamorgan.gov.uk",
   "Geocode": {
-    "Latitude": "51.4768153",
-    "Longitude": "-3.1794093"
+    "Latitude": "51.4770798",
+    "Longitude": "-3.1779781"
   },
-  "AddressLine1": "Ground Floor Commercial Unit 1 Bbc Building Central Square",
+  "AddressLine1": "Cardiff Bus Interchange Central Square",
   "AddressLine2": "Cathays",
   "AddressLine3": "Cardiff",
-  "PostCode": "CF10 1FS",
+  "PostCode": "CF10 1GF",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_ratingawaited_cy-gb",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_cy-gb",
+  "RatingDate": "2026-10-28",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 10,
+    "ConfidenceInManagement": 0
+  }
 }

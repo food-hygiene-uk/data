@@ -9,10 +9,17 @@
   "LocalAuthorityWebSite": "https://www.southnorfolkandbroadland.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "FoodandSafety@southnorfolkandbroadland.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.5812252",
+    "Longitude": "1.12695"
+  },
+  "AddressLine1": "12 Hawthorn Close",
+  "AddressLine2": "Wymondham",
+  "AddressLine3": "Norfolk",
+  "PostCode": "NR18 0HJ",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
   "RatingDate": null,
   "Scores": null
 }

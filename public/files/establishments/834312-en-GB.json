@@ -9,11 +9,13 @@
   "LocalAuthorityWebSite": "http://www.walsall.gov.uk/index/environment/food_production_and_quality.htm",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@walsall.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.587363",
+    "Longitude": "-1.984856"
+  },
   "AddressLine1": "231 Stafford Street",
   "AddressLine2": "Walsall",
   "AddressLine3": "West Midlands",
-  "AddressLine4": "WS2 8DF",
   "PostCode": "WS2 8DF",
   "SchemeType": "FHRS",
   "RatingValue": "3",

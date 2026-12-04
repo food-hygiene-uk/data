@@ -9,14 +9,21 @@
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.5422512",
+    "Longitude": "-0.2618867"
+  },
   "AddressLine1": "Fawood Children's Centre 35 Fawood Avenue",
   "AddressLine3": "London",
   "AddressLine4": "Brent",
   "PostCode": "NW10 8DX",
   "SchemeType": "FHRS",
-  "RatingValue": "Exempt",
-  "RatingKey": "fhrs_exempt_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-04-15",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

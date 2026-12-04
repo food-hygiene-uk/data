@@ -1,6 +1,6 @@
 {
   "FHRSID": 1979270,
-  "BusinessName": "Impact food group trading as Dolce @ Painsley Catholic College",
+  "BusinessName": "Impact food group T/A Dolce @ Painsley Catholic College",
   "BusinessType": "School/college/university",
   "LocalAuthorityBusinessID": "122474",
   "BusinessTypeID": 7845,
@@ -18,8 +18,12 @@
   "AddressLine3": "Stoke On Trent",
   "PostCode": "ST10 1LH",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-26",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

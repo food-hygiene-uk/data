@@ -9,11 +9,13 @@
   "LocalAuthorityWebSite": "http://www.walsall.gov.uk/index/environment/food_production_and_quality.htm",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@walsall.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.576945",
+    "Longitude": "-2.007172"
+  },
   "AddressLine1": "Reservoir Place",
   "AddressLine2": "Walsall",
   "AddressLine3": "West Midlands",
-  "AddressLine4": "WS2 9RX",
   "PostCode": "WS2 9RX",
   "SchemeType": "FHRS",
   "RatingValue": "4",

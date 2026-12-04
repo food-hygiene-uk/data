@@ -9,11 +9,13 @@
   "LocalAuthorityWebSite": "http://www.walsall.gov.uk/index/environment/food_production_and_quality.htm",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@walsall.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.576846",
+    "Longitude": "-2.00183"
+  },
   "AddressLine1": "Pleck Road",
   "AddressLine2": "Walsall",
   "AddressLine3": "West Midlands",
-  "AddressLine4": "WS2 9HE",
   "PostCode": "WS2 9HE",
   "SchemeType": "FHRS",
   "RatingValue": "5",

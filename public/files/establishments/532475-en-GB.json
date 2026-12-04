@@ -9,15 +9,22 @@
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.5586592",
+    "Longitude": "-0.3337527"
+  },
   "AddressLine1": "Sports Ground Rear Of 136",
   "AddressLine2": "Greenford Road",
   "AddressLine3": "Greenford",
   "AddressLine4": "Brent",
   "PostCode": "HA1 3QL",
   "SchemeType": "FHRS",
-  "RatingValue": "Exempt",
-  "RatingKey": "fhrs_exempt_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2024-05-22",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

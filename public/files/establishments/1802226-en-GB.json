@@ -7,7 +7,7 @@
   "LocalAuthorityCode": "876",
   "LocalAuthorityName": "Portsmouth",
   "LocalAuthorityWebSite": "http://www.portsmouth.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodsafety@portsmouthcc.gov.uk",
   "RightToReply": "&lt;p&gt;\n\tI agree with the inspection results but have since carried out the following improvements:&lt;/p&gt;\n&lt;p&gt;\n\tThe establishment has been thoroughly cleaned and procedures are in place to ensure that cleanliness is maintained.&lt;/p&gt;\n&lt;p&gt;\n\tThe staff have been retrained.&lt;/p&gt;\n&lt;p&gt;\n\tThe conditions found at the time of the inspection were not typical of the normal conditions at the establishment and arose because there was sudden rodent activity, despite having regular visits from pest control. Bait boxes and traps are in place, and staff were told to check. They should have been more visual and have since been told and made to fill out daily checks.&lt;/p&gt;\n",
   "Geocode": {
@@ -20,8 +20,12 @@
   "AddressLine4": "Southsea",
   "PostCode": "PO4 0SW",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "2",
+  "RatingKey": "fhrs_2_en-GB",
+  "RatingDate": "2026-10-28",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 15,
+    "ConfidenceInManagement": 10
+  }
 }

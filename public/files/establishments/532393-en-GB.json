@@ -9,15 +9,22 @@
   "LocalAuthorityWebSite": "http://www.brent.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ens.foodsafety@brent.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.5578093",
+    "Longitude": "-0.2607451"
+  },
   "AddressLine1": "Neasden L T Depot North Circular Road",
   "AddressLine2": "Stonebridge",
   "AddressLine3": "London",
   "AddressLine4": "Brent",
   "PostCode": "NW10 0LN",
   "SchemeType": "FHRS",
-  "RatingValue": "Exempt",
-  "RatingKey": "fhrs_exempt_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2023-11-23",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

@@ -9,11 +9,13 @@
   "LocalAuthorityWebSite": "http://www.walsall.gov.uk/index/environment/food_production_and_quality.htm",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@walsall.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.58356",
+    "Longitude": "-1.982201"
+  },
   "AddressLine1": "3-5 The Arcade",
   "AddressLine2": "Walsall",
   "AddressLine3": "West Midlands",
-  "AddressLine4": "WS1 1RE",
   "PostCode": "WS1 1RE",
   "SchemeType": "FHRS",
   "RatingValue": "4",

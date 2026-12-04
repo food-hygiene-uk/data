@@ -9,11 +9,13 @@
   "LocalAuthorityWebSite": "http://www.walsall.gov.uk/index/environment/food_production_and_quality.htm",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@walsall.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.5735057",
+    "Longitude": "-1.9778086"
+  },
   "AddressLine1": "3 West Bromwich Road",
   "AddressLine2": "Walsall",
   "AddressLine3": "West Midlands",
-  "AddressLine4": "WS1 3HS",
   "PostCode": "WS1 3HS",
   "SchemeType": "FHRS",
   "RatingValue": "5",

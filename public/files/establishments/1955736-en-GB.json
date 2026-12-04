@@ -1,6 +1,6 @@
 {
   "FHRSID": 1955736,
-  "BusinessName": "OVG Europe Ltd",
+  "BusinessName": "OVG Europe Ltd @ Bet 365 Stadium",
   "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "877759",
   "BusinessTypeID": 1,
@@ -19,8 +19,12 @@
   "AddressLine4": "Stoke-On-Trent",
   "PostCode": "ST4 4EG",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-30",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }

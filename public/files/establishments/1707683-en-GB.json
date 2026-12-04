@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "http://www.stoke.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "PublicProtection@stoke.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "Endon Road",
+  "Geocode": {
+    "Latitude": "53.0630109",
+    "Longitude": "-2.1603448"
+  },
+  "AddressLine2": "9-11 Endon Road",
   "AddressLine3": "Norton",
   "AddressLine4": "Stoke-On-Trent",
   "PostCode": "ST6 8NA",
