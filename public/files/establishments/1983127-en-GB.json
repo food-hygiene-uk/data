@@ -9,9 +9,13 @@
   "LocalAuthorityWebSite": "http://www.bury.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Commercial@bury.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "53.593208",
+    "Longitude": "-2.30270765"
+  },
   "AddressLine2": "Irwell Street",
   "AddressLine3": "Bury",
+  "PostCode": "BL90HE",
   "SchemeType": "FHRS",
   "RatingValue": "AwaitingInspection",
   "RatingKey": "fhrs_awaitinginspection_en-GB",

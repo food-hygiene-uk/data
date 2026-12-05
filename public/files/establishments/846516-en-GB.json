@@ -1,6 +1,6 @@
 {
   "FHRSID": 846516,
-  "BusinessName": "Bombay Sapphire Distillery",
+  "BusinessName": "The Bombay Sapphire Distillery",
   "BusinessType": "Manufacturers/packers",
   "LocalAuthorityBusinessID": "15/00038/CP",
   "BusinessTypeID": 7839,
@@ -10,17 +10,21 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehteam@basingstoke.gov.uk",
   "Geocode": {
-    "Latitude": "51.235416",
-    "Longitude": "-1.296924"
+    "Latitude": "51.2353859",
+    "Longitude": "-1.2968395"
   },
-  "AddressLine1": "The Bombay Sapphire Distillery",
-  "AddressLine2": "Laverstoke Mill",
-  "AddressLine3": "London Road",
-  "AddressLine4": "Laverstoke",
+  "AddressLine1": "Laverstoke Mill",
+  "AddressLine2": "London Road",
+  "AddressLine3": "Laverstoke",
+  "AddressLine4": "Whitchurch",
   "PostCode": "RG28 7NR",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2026-02-12",
-  "Scores": null
+  "RatingDate": "2026-11-30",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

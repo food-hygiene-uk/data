@@ -1,6 +1,6 @@
 {
   "FHRSID": 2009706,
-  "BusinessName": "GAIL's Bakery Brent Cross",
+  "BusinessName": "Gail's Bakery Brent Cross",
   "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "26/00704/COMM",
   "BusinessTypeID": 1,
@@ -10,11 +10,15 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "FoodSafety@barnet.gov.uk",
   "Geocode": null,
-  "AddressLine1": "6 Arbour  Street",
+  "AddressLine1": "6 Arbour Street London",
   "PostCode": "NW2 8AU",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-24",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

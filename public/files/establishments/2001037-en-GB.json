@@ -7,17 +7,19 @@
   "LocalAuthorityCode": "409",
   "LocalAuthorityName": "Dudley",
   "LocalAuthorityWebSite": "http://www.dudley.gov.uk",
-  "NewRatingPending": true,
-  "Geocode": {
-    "Latitude": "52.4819728",
-    "Longitude": "-2.1215324"
-  },
-  "AddressLine1": "117 High Street",
-  "AddressLine2": "Brierley Hill",
+  "NewRatingPending": false,
+  "Geocode": null,
+  "AddressLine1": "Red Power Shop",
+  "AddressLine2": "117 High Street",
+  "AddressLine3": "Brierley Hill",
   "PostCode": "DY5 3AU",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "1",
+  "RatingKey": "fhrs_1_en-GB",
+  "RatingDate": "2026-10-30",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 15,
+    "ConfidenceInManagement": 20
+  }
 }

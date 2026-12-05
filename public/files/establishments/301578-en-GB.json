@@ -1,6 +1,6 @@
 {
   "FHRSID": 301578,
-  "BusinessName": "The Headquarters",
+  "BusinessName": "The Headquarters / The Big Smash",
   "BusinessType": "Pub/bar/nightclub",
   "LocalAuthorityBusinessID": "68514",
   "BusinessTypeID": 7843,
@@ -18,8 +18,12 @@
   "AddressLine3": "Carlisle",
   "PostCode": "CA1 1RP",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-05",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

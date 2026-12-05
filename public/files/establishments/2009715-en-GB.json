@@ -10,14 +10,18 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "FoodSafety@barnet.gov.uk",
   "Geocode": {
-    "Latitude": "51.5768122",
-    "Longitude": "-0.2240507"
+    "Latitude": "51.576185",
+    "Longitude": "-0.224534"
   },
-  "AddressLine1": "Unit X1 Brent Cross Shopping Centre",
+  "AddressLine1": "Brent Cross Shopping Centre  Prince Charles Drive London",
   "PostCode": "NW4 3FN",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-14",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 0
+  }
 }

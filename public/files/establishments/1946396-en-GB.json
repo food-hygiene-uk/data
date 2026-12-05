@@ -9,7 +9,13 @@
   "LocalAuthorityWebSite": "http://www.ashford.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "envhealth@ashford.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.1487963",
+    "Longitude": "0.8750001"
+  },
+  "AddressLine1": "7 High Street",
+  "AddressLine3": "Ashford",
+  "PostCode": "TN24 8TH",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

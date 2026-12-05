@@ -9,9 +9,14 @@
   "LocalAuthorityWebSite": "http://www.bury.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Commercial@bury.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "53.5899435",
+    "Longitude": "-2.2960577"
+  },
+  "AddressLine1": "'Millenium Centre' Bury College",
   "AddressLine2": "Market Street",
   "AddressLine3": "Bury",
+  "PostCode": "BL9 0BD",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

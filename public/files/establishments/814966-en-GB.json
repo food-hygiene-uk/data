@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "http://www.cornwall.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "businesscompliance@cornwall.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "The Co-Operative Bank",
+  "Geocode": {
+    "Latitude": "50.876571",
+    "Longitude": "-4.483414"
+  },
+  "AddressLine1": "The Co-Operative Food",
   "AddressLine2": "Kilkhampton",
   "AddressLine3": "Bude",
   "AddressLine4": "Cornwall",

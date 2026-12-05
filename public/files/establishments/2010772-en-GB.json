@@ -9,17 +9,19 @@
   "LocalAuthorityWebSite": "http://www.bassetlaw.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmental.health@bassetlaw.gov.uk",
-  "Geocode": {
-    "Latitude": "53.3197915505951",
-    "Longitude": "-1.14439469990761"
-  },
+  "Geocode": null,
   "AddressLine1": "At Catering Van On Land At",
   "AddressLine2": "Claylands Avenue",
   "AddressLine3": "Worksop",
   "AddressLine4": "Nottinghamshire",
+  "PostCode": "S81 7BE",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-26",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

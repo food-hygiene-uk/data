@@ -1,6 +1,6 @@
 {
   "FHRSID": 1997894,
-  "BusinessName": "Kudos Catering - Coffee Truck LG08",
+  "BusinessName": "Kudos Catering - American Food Truck LG08",
   "BusinessType": "Mobile caterer",
   "LocalAuthorityBusinessID": "267189",
   "BusinessTypeID": 7846,
@@ -15,8 +15,12 @@
   "AddressLine4": "Bristol",
   "PostCode": "BS14 0XD",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-25",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 5,
+    "ConfidenceInManagement": 0
+  }
 }

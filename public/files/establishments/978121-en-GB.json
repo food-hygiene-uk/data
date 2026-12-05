@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "http://www.cornwall.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "businesscompliance@cornwall.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Marks & Spencer",
+  "Geocode": {
+    "Latitude": "50.5172257",
+    "Longitude": "-4.8593062"
+  },
+  "AddressLine1": "Bp",
   "AddressLine2": "Wadebridge SF Connect",
   "AddressLine3": "Wadebridge",
   "AddressLine4": "Cornwall",

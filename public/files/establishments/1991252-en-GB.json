@@ -7,7 +7,7 @@
   "LocalAuthorityCode": "068",
   "LocalAuthorityName": "North East Derbyshire",
   "LocalAuthorityWebSite": "http://www.ne-derbyshire.gov.uk/",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "envhealth@ne-derbyshire.gov.uk",
   "Geocode": {
     "Latitude": "53.2331544",
@@ -19,8 +19,12 @@
   "AddressLine4": "Arkwright Town",
   "PostCode": "S44 5BS",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2026-10-30",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 10
+  }
 }

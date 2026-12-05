@@ -7,23 +7,22 @@
   "LocalAuthorityCode": "876",
   "LocalAuthorityName": "Portsmouth",
   "LocalAuthorityWebSite": "http://www.portsmouth.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodsafety@portsmouthcc.gov.uk",
   "Geocode": {
-    "Latitude": "50.7845916748047",
-    "Longitude": "-1.07392799854279"
+    "Latitude": "50.7844659",
+    "Longitude": "-1.0741321"
   },
-  "AddressLine1": "59-61",
-  "AddressLine2": "St Ronans Road",
-  "AddressLine3": "Southsea",
+  "AddressLine1": "59 - 61 St Ronans Road",
+  "AddressLine2": "Southsea",
   "PostCode": "PO4 0PP",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2018-09-05",
+  "RatingValue": "1",
+  "RatingKey": "fhrs_1_en-GB",
+  "RatingDate": "2026-10-30",
   "Scores": {
-    "Hygiene": 5,
-    "Structural": 5,
-    "ConfidenceInManagement": 5
+    "Hygiene": 15,
+    "Structural": 10,
+    "ConfidenceInManagement": 20
   }
 }

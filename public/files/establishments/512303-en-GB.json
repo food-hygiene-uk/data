@@ -9,6 +9,7 @@
   "LocalAuthorityWebSite": "http://www.dacorum.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ecp@dacorum.gov.uk",
+  "RightToReply": "&lt;table border=&quot;1&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;width:633px;&quot; width=&quot;633&quot;&gt;\n\t&lt;tbody&gt;\n\t\t&lt;tr&gt;\n\t\t\t&lt;td style=&quot;width:633px;height:126px;&quot;&gt;\n\t\t\t\t&lt;p&gt;\n\t\t\t\t\tWe accept the findings of the inspection and have acted on them. The hand wash basin water heater has been replaced on the 4th November 2026. Old Bills Pest Control contractor now attends regularly. Their first visit being the 2nd of November 2026 and their second visit the 24th of November 2026. They are due to visit again during the week commencing the 7th December 2026 and again three weeks after that. The dry store has been proofed and traps are in place, and no further activity has been found since the inspection. The fridge door seal has been replaced, new fridge thermometers are in use and temperatures are recorded every day. The structural items raised have been repaired.&lt;br /&gt;\n\t\t\t\t\tAll staff have been assigned and completed a Food Allergen Awareness v9 course and all food handling staff the Level 2 Food Hygiene and Safety for Catering v18 course. Our Trail food safety management system has been updated and is now backed up by paper daily record sheets. The one item still open is the kitchen extraction system, which was not identified as an immediate concern and remains on our action list.&lt;/p&gt;\n\t\t\t\t&lt;div&gt;\n\t\t\t\t\tThe inspection took place on an unusually busy Saturday when our manager was absent through illness, leaving the team short-staffed across the kitchen and front of house. We accept that standards should not depend on one person being present. Staff have since been retrained so that the daily checks are completed whoever is on duty.&lt;/div&gt;\n\t\t\t\t&lt;div&gt;\n\t\t\t\t\t&amp;nbsp;&lt;/div&gt;\n\t\t\t\t&lt;div&gt;\n\t\t\t\t\tHand washing: the water heater serving the hand wash basin had recently failed. Staff were using the sink next to it, which had hot water, soap and blue roll, but on the day washing-up had built up in that sink and we accept it was not a suitable place to wash hands. A new water heater has been fitted and the hand wash basin is back in use.&lt;/div&gt;\n\t\t\t\t&lt;div&gt;\n\t\t\t\t\t&amp;nbsp;&lt;/div&gt;\n\t\t\t\t&lt;div&gt;\n\t\t\t\t\tPest control: droppings were found in the dry store cupboard. A pest control contractor now visits frequently, the cupboard has been proofed and traps are in place. No further droppings have been found since the inspection. A deep cleaning rota now runs alongside our daily cleaning and includes checks of the dry store.&lt;/div&gt;\n\t\t\t\t&lt;div&gt;\n\t\t\t\t\t&amp;nbsp;&lt;/div&gt;\n\t\t\t\t&lt;div&gt;\n\t\t\t\t\tTemperature control: the food probed had recently been taken out of the fridge for use, which we believe contributed to the reading. We have nonetheless replaced the fridge seal on the 26th November 2026, added new fridge thermometers and introduced a written daily temperature record, which is also logged in Trail.&lt;/div&gt;\n\t\t\t\t&lt;div&gt;\n\t\t\t\t\t&amp;nbsp;&lt;/div&gt;\n\t\t\t\t&lt;div&gt;\n\t\t\t\t\tThermometers: one infrared thermometer had a flat battery and the spare could not be found at the time. It has since been located. Two working probe thermometers were on site, but we accept these were not shown to the officer.&lt;/div&gt;\n\t\t\t\t&lt;div&gt;\n\t\t\t\t\t&amp;nbsp;&lt;/div&gt;\n\t\t\t\t&lt;div&gt;\n\t\t\t\t\tPersonal hygiene: all staff have been instructed to remove nail polish, false nails and jewellery at work.&lt;/div&gt;\n\t\t\t\t&lt;div&gt;\n\t\t\t\t\t&amp;nbsp;&lt;/div&gt;\n\t\t\t\t&lt;div&gt;\n\t\t\t\t\tRecords and training: every member of staff has been instructed to complete the food safety records daily and to flag any problem straight away. Although not raised at the inspection, the manager has also delivered additional allergen training on top of existing training.&lt;/div&gt;\n\t\t\t\t&lt;div&gt;\n\t\t\t\t\t&amp;nbsp;&lt;/div&gt;\n\t\t\t&lt;/td&gt;\n\t\t&lt;/tr&gt;\n\t&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;\n\t&amp;nbsp;&lt;/p&gt;\n",
   "Geocode": {
     "Latitude": "51.748265",
     "Longitude": "-0.431644"
@@ -18,8 +19,12 @@
   "AddressLine4": "Hertfordshire",
   "PostCode": "HP3 8QG",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingPublication",
-  "RatingKey": "fhrs_awaitingpublication_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "1",
+  "RatingKey": "fhrs_1_en-GB",
+  "RatingDate": "2026-10-24",
+  "Scores": {
+    "Hygiene": 10,
+    "Structural": 10,
+    "ConfidenceInManagement": 20
+  }
 }
