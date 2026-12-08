@@ -7,20 +7,23 @@
   "LocalAuthorityCode": "433",
   "LocalAuthorityName": "Walsall",
   "LocalAuthorityWebSite": "http://www.walsall.gov.uk/index/environment/food_production_and_quality.htm",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@walsall.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Walsall",
-  "AddressLine2": "West Midlands",
-  "AddressLine3": "WS1 2DT",
+  "Geocode": {
+    "Latitude": "52.582532",
+    "Longitude": "-1.9688"
+  },
+  "AddressLine1": "22 Chuckery Road",
+  "AddressLine2": "Walsall",
+  "AddressLine3": "West Midlands",
   "PostCode": "WS1 2DT",
   "SchemeType": "FHRS",
-  "RatingValue": "2",
-  "RatingKey": "fhrs_2_en-GB",
-  "RatingDate": "2024-08-28",
+  "RatingValue": "1",
+  "RatingKey": "fhrs_1_en-GB",
+  "RatingDate": "2026-11-02",
   "Scores": {
-    "Hygiene": 10,
+    "Hygiene": 15,
     "Structural": 15,
-    "ConfidenceInManagement": 10
+    "ConfidenceInManagement": 20
   }
 }

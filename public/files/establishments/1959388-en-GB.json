@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "http://www.pendle.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmental.food@pendle.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Suite 168",
+  "Geocode": {
+    "Latitude": "53.8246662",
+    "Longitude": "-2.2369508"
+  },
+  "AddressLine1": "Office 171",
   "AddressLine2": "Northlight House",
   "AddressLine3": "Pendle Road",
   "AddressLine4": "Brierfield",

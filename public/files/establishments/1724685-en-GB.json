@@ -9,7 +9,14 @@
   "LocalAuthorityWebSite": "http://www.dover.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "publicprotection@dover.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.1239696",
+    "Longitude": "1.3137982"
+  },
+  "AddressLine1": "7 Bench Street",
+  "AddressLine3": "Dover",
+  "AddressLine4": "Kent",
+  "PostCode": "CT16 1JH",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

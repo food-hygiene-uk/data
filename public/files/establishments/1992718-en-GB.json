@@ -10,15 +10,20 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "publicprotection@dover.gov.uk",
   "Geocode": {
-    "Latitude": "51.2258576",
-    "Longitude": "1.403422"
+    "Latitude": "51.2259449",
+    "Longitude": "1.4034404"
   },
-  "AddressLine1": "74 Middle Street",
+  "AddressLine1": "78 Middle Street",
   "AddressLine3": "Deal",
+  "AddressLine4": "Kent",
   "PostCode": "CT14 6HL",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-27",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }

@@ -1,6 +1,6 @@
 {
   "FHRSID": 1657398,
-  "BusinessName": "Beef King Chesterfield",
+  "BusinessName": "Beef King Chesterfield Ltd",
   "BusinessType": "Takeaway/sandwich shop",
   "LocalAuthorityBusinessID": "0018d00000Xm70Y",
   "BusinessTypeID": 7844,
@@ -20,6 +20,10 @@
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2026-01-14",
-  "Scores": null
+  "RatingDate": "2026-12-01",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 0
+  }
 }

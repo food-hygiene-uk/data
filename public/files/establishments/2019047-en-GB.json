@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.reading.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "consumerprotection@reading.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "1 Station Hill Gerard Street",
-  "AddressLine3": "Reading",
-  "PostCode": "RG1 1NB",
+  "Geocode": {
+    "Latitude": "51.458119",
+    "Longitude": "-0.9735346"
+  },
+  "AddressLine1": "OFFICE 1 STATION HILL SQUARE",
+  "AddressLine3": "READING",
+  "PostCode": "RG1 1LN",
   "SchemeType": "FHRS",
   "RatingValue": "AwaitingInspection",
   "RatingKey": "fhrs_awaitinginspection_en-GB",

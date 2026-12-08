@@ -9,7 +9,15 @@
   "LocalAuthorityWebSite": "http://www.southkesteven.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "healthy@southkesteven.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.6514449",
+    "Longitude": "-0.4750197"
+  },
+  "AddressLine1": "The Hub",
+  "AddressLine2": "Blackfriars Street",
+  "AddressLine3": "Stamford",
+  "AddressLine4": "Lincolnshire",
+  "PostCode": "PE9 2BW",
   "SchemeType": "FHRS",
   "RatingValue": "Exempt",
   "RatingKey": "fhrs_exempt_en-GB",

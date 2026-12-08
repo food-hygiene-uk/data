@@ -9,7 +9,13 @@
   "LocalAuthorityWebSite": "http://www.ashford.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "envhealth@ashford.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.1482253",
+    "Longitude": "0.8704747"
+  },
+  "AddressLine1": "2 Middle Street",
+  "AddressLine3": "Ashford",
+  "PostCode": "TN23 1AY",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

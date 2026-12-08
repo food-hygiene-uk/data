@@ -1,6 +1,6 @@
 {
   "FHRSID": 2001634,
-  "BusinessName": "Bhook",
+  "BusinessName": "Taza Grill",
   "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "9103200",
   "BusinessTypeID": 1,
@@ -18,8 +18,12 @@
   "AddressLine4": "London",
   "PostCode": "E10 7EA",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-05",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }
