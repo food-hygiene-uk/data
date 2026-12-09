@@ -7,23 +7,23 @@
   "LocalAuthorityCode": "893",
   "LocalAuthorityName": "Southend-On-Sea",
   "LocalAuthorityWebSite": "http://www.southend.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "EnvironmentalHealth@southend.gov.uk",
   "Geocode": {
-    "Latitude": "51.550447",
-    "Longitude": "0.703133"
+    "Latitude": "51.5502759",
+    "Longitude": "0.7033093"
   },
   "AddressLine1": "345 Victoria Avenue",
-  "AddressLine2": "Southend-On-Sea",
+  "AddressLine2": "Southend-on-sea",
   "AddressLine3": "Essex",
   "PostCode": "SS2 6NH",
   "SchemeType": "FHRS",
-  "RatingValue": "4",
-  "RatingKey": "fhrs_4_en-GB",
-  "RatingDate": "2025-03-24",
+  "RatingValue": "1",
+  "RatingKey": "fhrs_1_en-GB",
+  "RatingDate": "2026-11-03",
   "Scores": {
-    "Hygiene": 5,
+    "Hygiene": 10,
     "Structural": 10,
-    "ConfidenceInManagement": 5
+    "ConfidenceInManagement": 20
   }
 }

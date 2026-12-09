@@ -7,12 +7,23 @@
   "LocalAuthorityCode": "555",
   "LocalAuthorityName": "Caerffili",
   "LocalAuthorityWebSite": "http://www.caerphilly.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "FoodHealthSafety@CAERPHILLY.GOV.UK",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.6631646",
+    "Longitude": "-3.254753"
+  },
+  "AddressLine1": "5 Gaer Place",
+  "AddressLine3": "Gelligaer",
+  "AddressLine4": "Hengoed",
+  "PostCode": "CF82 8EQ",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_ratingawaited_cy-gb",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_cy-gb",
+  "RatingDate": "2026-11-03",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 10,
+    "ConfidenceInManagement": 5
+  }
 }

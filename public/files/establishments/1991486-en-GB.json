@@ -1,6 +1,6 @@
 {
   "FHRSID": 1991486,
-  "BusinessName": "Cliffe Coffee Shop",
+  "BusinessName": "Costa Cliffe Coffee Shop",
   "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "9107593",
   "BusinessTypeID": 1,
@@ -18,8 +18,12 @@
   "AddressLine4": "East Sussex",
   "PostCode": "BN7 2XH",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-08",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 0,
+    "ConfidenceInManagement": 5
+  }
 }

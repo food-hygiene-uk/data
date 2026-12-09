@@ -1,6 +1,6 @@
 {
   "FHRSID": 2011150,
-  "BusinessName": "Oakhouse Foods Limited",
+  "BusinessName": "Oakhouse Foods",
   "BusinessType": "Distributors/Transporters",
   "LocalAuthorityBusinessID": "PI/1000000992",
   "BusinessTypeID": 7,
@@ -18,8 +18,12 @@
   "AddressLine3": "WESTBURY",
   "PostCode": "BA13 4JW",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-19",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 0
+  }
 }
