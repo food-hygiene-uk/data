@@ -9,10 +9,16 @@
   "LocalAuthorityWebSite": "http://www.kingston.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.safety@kingston.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.4021139",
+    "Longitude": "-0.2737567"
+  },
+  "AddressLine1": "55 Georgia Road",
+  "AddressLine2": "New Malden",
+  "PostCode": "KT3 3QX",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
   "RatingDate": null,
   "Scores": null
 }

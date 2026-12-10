@@ -9,8 +9,10 @@
   "LocalAuthorityWebSite": "http://www.lancaster.gov.uk/foodratings",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodratings@lancaster.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Seatruck Ferries",
+  "Geocode": {
+    "Latitude": "54.0355174",
+    "Longitude": "-2.91556"
+  },
   "AddressLine2": "North Quay",
   "AddressLine3": "Heysham Harbour",
   "AddressLine4": "Heysham",
@@ -18,10 +20,10 @@
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2026-06-02",
+  "RatingDate": "2026-12-02",
   "Scores": {
     "Hygiene": 0,
-    "Structural": 0,
+    "Structural": 5,
     "ConfidenceInManagement": 0
   }
 }

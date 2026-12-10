@@ -1,9 +1,9 @@
 {
   "FHRSID": 1667147,
-  "BusinessName": "Brew 33",
-  "BusinessType": "Restaurant/Cafe/Canteen",
+  "BusinessName": "Bleu Rivera lounge",
+  "BusinessType": "Pub/bar/nightclub",
   "LocalAuthorityBusinessID": "279965",
-  "BusinessTypeID": 1,
+  "BusinessTypeID": 7843,
   "LocalAuthorityCode": "404",
   "LocalAuthorityName": "Bradford",
   "LocalAuthorityWebSite": "http://www.bradford.gov.uk",
@@ -18,8 +18,12 @@
   "AddressLine3": "Bradford",
   "PostCode": "BD1 3JH",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2024-09-10",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

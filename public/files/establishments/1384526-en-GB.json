@@ -9,10 +9,14 @@
   "LocalAuthorityWebSite": "http://www.cheshirewestandchester.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodsafety@cheshirewestandchester.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "53.1897709",
+    "Longitude": "-2.5398626"
+  },
   "AddressLine1": "Former Unit 2 Delamere Street",
   "AddressLine3": "Winsford",
   "AddressLine4": "Cheshire",
+  "PostCode": "CW7 2LS",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

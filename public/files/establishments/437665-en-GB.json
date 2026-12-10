@@ -1,29 +1,29 @@
 {
   "FHRSID": 437665,
-  "BusinessName": "Saffron Spice",
+  "BusinessName": "Saffron Lounge",
   "BusinessType": "Takeaway/sandwich shop",
   "LocalAuthorityBusinessID": "38010",
   "BusinessTypeID": 7844,
   "LocalAuthorityCode": "425",
   "LocalAuthorityName": "Sheffield",
   "LocalAuthorityWebSite": "https://www.sheffield.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "healthprotection@sheffield.gov.uk",
   "Geocode": {
-    "Latitude": "53.47409",
-    "Longitude": "-1.488531"
+    "Latitude": "53.4736835",
+    "Longitude": "-1.4872656"
   },
-  "AddressLine2": "1a Wortley Road",
-  "AddressLine3": "High Green",
+  "AddressLine1": "1a Wortley Road",
+  "AddressLine2": "High Green",
   "AddressLine4": "Sheffield",
   "PostCode": "S35 4LQ",
   "SchemeType": "FHRS",
-  "RatingValue": "1",
-  "RatingKey": "fhrs_1_en-GB",
-  "RatingDate": "2025-10-21",
+  "RatingValue": "3",
+  "RatingKey": "fhrs_3_en-GB",
+  "RatingDate": "2026-11-10",
   "Scores": {
     "Hygiene": 10,
-    "Structural": 15,
-    "ConfidenceInManagement": 20
+    "Structural": 10,
+    "ConfidenceInManagement": 10
   }
 }

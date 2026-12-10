@@ -1,6 +1,6 @@
 {
   "FHRSID": 1758562,
-  "BusinessName": "Friends",
+  "BusinessName": "Friends LU Bistro",
   "BusinessType": "Takeaway/sandwich shop",
   "LocalAuthorityBusinessID": "75816",
   "BusinessTypeID": 7844,
@@ -9,12 +9,15 @@
   "LocalAuthorityWebSite": "http://www.lancaster.gov.uk/foodratings",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodratings@lancaster.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Vice Chancellors Office",
-  "AddressLine2": "Bailrigg Lane",
-  "AddressLine3": "Bailrigg",
+  "Geocode": {
+    "Latitude": "54.0099552",
+    "Longitude": "-2.7847371"
+  },
+  "AddressLine1": "Unit 4 Edward Roberts Court",
+  "AddressLine2": "Tower Avenue",
+  "AddressLine3": "Lancaster University",
   "AddressLine4": "Lancaster",
-  "PostCode": "LA1 4YW",
+  "PostCode": "LA1 4YG",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

@@ -9,10 +9,14 @@
   "LocalAuthorityWebSite": "http://www.cheshirewestandchester.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodsafety@cheshirewestandchester.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Cheshire Oaks Outlet Village Kinsey Road",
+  "Geocode": {
+    "Latitude": "53.2649129",
+    "Longitude": "-2.882612"
+  },
+  "AddressLine1": "Food Kiosk Cheshire Oaks Outlet Village Kinsey Road",
   "AddressLine3": "Ellesmere Port",
   "AddressLine4": "Cheshire",
+  "PostCode": "CH65 9JJ",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

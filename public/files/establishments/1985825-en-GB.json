@@ -9,9 +9,13 @@
   "LocalAuthorityWebSite": "http://www.durham.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehcp@durham.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "THE OLD AMBULANCE HALL JOHN STREET",
-  "AddressLine3": "CONSETT",
+  "Geocode": {
+    "Latitude": "54.8538458",
+    "Longitude": "-1.83244835"
+  },
+  "AddressLine1": "John Street",
+  "AddressLine3": "Consett",
+  "AddressLine4": "United Kingdom",
   "PostCode": "DH8 5AS",
   "SchemeType": "FHRS",
   "RatingValue": "5",

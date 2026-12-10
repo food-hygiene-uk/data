@@ -1,6 +1,6 @@
 {
   "FHRSID": 1984777,
-  "BusinessName": "North Fire Pizza",
+  "BusinessName": "North Fire Ltd",
   "BusinessType": "Mobile caterer",
   "LocalAuthorityBusinessID": "11289",
   "BusinessTypeID": 7846,
@@ -11,8 +11,12 @@
   "LocalAuthorityEmailAddress": "commercial@westmorlandandfurness.gov.uk",
   "Geocode": null,
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-27",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

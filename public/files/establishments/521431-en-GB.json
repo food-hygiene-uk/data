@@ -9,16 +9,19 @@
   "LocalAuthorityWebSite": "http://www.durham.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehcp@durham.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "FORRESTERS ARMS 52 MARKET PLACE",
+  "Geocode": {
+    "Latitude": "54.6254028",
+    "Longitude": "-2.0839389"
+  },
+  "AddressLine1": "52-53 MARKET PLACE",
   "AddressLine3": "MIDDLETON-IN-TEESDALE",
   "PostCode": "DL12 0QH",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2024-09-26",
+  "RatingDate": "2026-11-26",
   "Scores": {
-    "Hygiene": 0,
+    "Hygiene": 5,
     "Structural": 5,
     "ConfidenceInManagement": 5
   }
