@@ -1,6 +1,6 @@
 {
   "FHRSID": 1896598,
-  "BusinessName": "Malvern Wells C Of E Primary School",
+  "BusinessName": "Malvern Wells C Of E Primary School And Wrap Around",
   "BusinessType": "School/college/university",
   "LocalAuthorityBusinessID": "25/00881/FOOD",
   "BusinessTypeID": 7845,
@@ -18,8 +18,12 @@
   "AddressLine3": "Worcestershire",
   "PostCode": "WR14 4HF",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-03",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

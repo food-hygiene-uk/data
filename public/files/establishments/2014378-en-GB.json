@@ -1,6 +1,6 @@
 {
   "FHRSID": 2014378,
-  "BusinessName": "Anatolia Restaurant",
+  "BusinessName": "Anatolia restaurant",
   "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "68287",
   "BusinessTypeID": 1,
@@ -13,13 +13,15 @@
     "Latitude": "52.6040896",
     "Longitude": "1.7297371"
   },
-  "AddressLine2": "42a King Street",
-  "AddressLine3": "Great Yarmouth",
-  "AddressLine4": "Norfolk",
+  "AddressLine2": "42A King Street",
   "PostCode": "NR30 2PN",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-07",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }
