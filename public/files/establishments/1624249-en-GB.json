@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "https://www.edinburgh.gov.uk/food-safety-hygiene",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@edinburgh.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "C/O City of Edinburgh Council",
+  "Geocode": {
+    "Latitude": "55.9359584",
+    "Longitude": "-3.1380691"
+  },
+  "AddressLine1": "55 Peffer Place",
   "AddressLine2": "Edinburgh",
   "SchemeType": "FHIS",
   "RatingValue": "Awaiting Inspection",

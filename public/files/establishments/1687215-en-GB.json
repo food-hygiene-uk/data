@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "https://www.edinburgh.gov.uk/food-safety-hygiene",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@edinburgh.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "C/O City of Edinburgh Council",
+  "Geocode": {
+    "Latitude": "55.9638379",
+    "Longitude": "-3.1661208"
+  },
+  "AddressLine1": "37-39 St Clair Street",
   "AddressLine2": "Edinburgh",
   "SchemeType": "FHIS",
   "RatingValue": "Pass",

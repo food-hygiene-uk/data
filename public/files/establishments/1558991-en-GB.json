@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "https://www.edinburgh.gov.uk/food-safety-hygiene",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@edinburgh.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "C/O City of Edinburgh Council",
+  "Geocode": {
+    "Latitude": "55.92953368",
+    "Longitude": "-3.25481188"
+  },
+  "AddressLine1": "Stenhouse Mill Wynd",
   "AddressLine2": "Edinburgh",
   "SchemeType": "FHIS",
   "RatingValue": "Pass",

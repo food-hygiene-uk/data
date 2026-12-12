@@ -9,10 +9,22 @@
   "LocalAuthorityWebSite": "http://www.spelthorne.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "eh.commercial@spelthorne.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.3970742",
+    "Longitude": "-0.4784682"
+  },
+  "AddressLine1": "Unit 24",
+  "AddressLine2": "Conalcrete Site",
+  "AddressLine3": "Littleton Lane",
+  "AddressLine4": "Shepperton",
+  "PostCode": "TW17 0NF",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-25",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }

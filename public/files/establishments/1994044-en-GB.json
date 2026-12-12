@@ -9,9 +9,14 @@
   "LocalAuthorityWebSite": "http://www.newrymournedown.org",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehealth@nmandd.org",
-  "Geocode": null,
-  "AddressLine1": "Forkhill",
-  "AddressLine3": "Newry",
+  "Geocode": {
+    "Latitude": "54.081844329834",
+    "Longitude": "-6.45116806030273"
+  },
+  "AddressLine1": "29 Main Street",
+  "AddressLine2": "Shean",
+  "AddressLine3": "Forkhill",
+  "AddressLine4": "Armagh",
   "PostCode": "BT35 9SQ",
   "SchemeType": "FHRS",
   "RatingValue": "5",

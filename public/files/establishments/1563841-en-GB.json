@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "https://www.edinburgh.gov.uk/food-safety-hygiene",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@edinburgh.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "C/O City of Edinburgh Council",
+  "Geocode": {
+    "Latitude": "55.9367656",
+    "Longitude": "-3.4035316"
+  },
+  "AddressLine1": "Chariot Drive",
   "AddressLine2": "Edinburgh",
   "SchemeType": "FHIS",
   "RatingValue": "Pass",

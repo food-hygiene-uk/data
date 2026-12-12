@@ -8,7 +8,7 @@
   "LocalAuthorityName": "Herefordshire",
   "LocalAuthorityWebSite": "http://www.herefordshire.gov.uk/",
   "NewRatingPending": false,
-  "LocalAuthorityEmailAddress": "info@herefordshire.gov.uk",
+  "LocalAuthorityEmailAddress": "ehtscommercialsru@herefordshire.gov.uk",
   "Geocode": {
     "Latitude": "52.203377",
     "Longitude": "-3.029993"
@@ -17,8 +17,12 @@
   "AddressLine4": "Kington",
   "PostCode": "HR5 3BJ",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-23",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }

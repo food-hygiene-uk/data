@@ -10,15 +10,20 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehealth@nmandd.org",
   "Geocode": {
-    "Latitude": "54.3976816",
-    "Longitude": "-5.7609988"
+    "Latitude": "54.39762",
+    "Longitude": "-5.758148"
   },
   "AddressLine1": "2 Killyleagh Street",
   "AddressLine3": "Crossgar",
+  "AddressLine4": "Down",
   "PostCode": "BT30 9DQ",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-16",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }

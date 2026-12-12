@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "https://www.edinburgh.gov.uk/food-safety-hygiene",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@edinburgh.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "C/O City of Edinburgh Council",
+  "Geocode": {
+    "Latitude": "55.93554",
+    "Longitude": "-3.2416"
+  },
+  "AddressLine1": "357 Gorgie Road",
   "AddressLine2": "Edinburgh",
   "SchemeType": "FHIS",
   "RatingValue": "Pass",

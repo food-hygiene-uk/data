@@ -9,9 +9,12 @@
   "LocalAuthorityWebSite": "http://www.erewash.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@erewash.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Bulls Head - Former",
-  "AddressLine2": "Little Hallam Hill",
+  "Geocode": {
+    "Latitude": "52.9602088",
+    "Longitude": "-1.3084411"
+  },
+  "AddressLine1": "Bulls Head",
+  "AddressLine2": "22 Little Hallam Hill",
   "AddressLine4": "Ilkeston",
   "PostCode": "DE7 4LY",
   "SchemeType": "FHRS",

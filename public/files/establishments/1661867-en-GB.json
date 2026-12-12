@@ -9,9 +9,14 @@
   "LocalAuthorityWebSite": "http://www.newrymournedown.org",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehealth@nmandd.org",
-  "Geocode": null,
-  "AddressLine1": "Kilcoo",
+  "Geocode": {
+    "Latitude": "54.232339",
+    "Longitude": "-6.03739"
+  },
+  "AddressLine1": "112 Dublin Road",
+  "AddressLine2": "Moyad",
   "AddressLine3": "Newry",
+  "AddressLine4": "Down",
   "PostCode": "BT34 5HP",
   "SchemeType": "FHRS",
   "RatingValue": "5",

@@ -7,23 +7,23 @@
   "LocalAuthorityCode": "555",
   "LocalAuthorityName": "Caerphilly",
   "LocalAuthorityWebSite": "http://www.caerphilly.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "FoodHealthSafety@CAERPHILLY.GOV.UK",
   "Geocode": {
-    "Latitude": "51.6664519",
-    "Longitude": "-3.1955425"
+    "Latitude": "51.6664521",
+    "Longitude": "-3.195528"
   },
   "AddressLine1": "New Foresters Arms",
   "AddressLine2": "110 High Street",
-  "AddressLine4": "Blackwood",
+  "AddressLine3": "Blackwood",
   "PostCode": "NP12 1AF",
   "SchemeType": "FHRS",
-  "RatingValue": "3",
-  "RatingKey": "fhrs_3_cy-gb",
-  "RatingDate": "2023-09-13",
+  "RatingValue": "1",
+  "RatingKey": "fhrs_1_cy-gb",
+  "RatingDate": "2026-11-06",
   "Scores": {
-    "Hygiene": 5,
-    "Structural": 10,
-    "ConfidenceInManagement": 10
+    "Hygiene": 10,
+    "Structural": 15,
+    "ConfidenceInManagement": 20
   }
 }

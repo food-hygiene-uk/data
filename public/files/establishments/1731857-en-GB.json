@@ -9,9 +9,14 @@
   "LocalAuthorityWebSite": "http://www.newrymournedown.org",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehealth@nmandd.org",
-  "Geocode": null,
-  "AddressLine1": "Warrenpoint",
-  "AddressLine3": "Newry",
+  "Geocode": {
+    "Latitude": "54.101261",
+    "Longitude": "-6.255611"
+  },
+  "AddressLine1": "24 The Square",
+  "AddressLine2": "Ringmackilroy",
+  "AddressLine3": "Warrenpoint",
+  "AddressLine4": "Down",
   "PostCode": "BT34 3JT",
   "SchemeType": "FHRS",
   "RatingValue": "5",

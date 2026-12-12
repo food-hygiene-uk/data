@@ -9,9 +9,14 @@
   "LocalAuthorityWebSite": "http://www.newrymournedown.org",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehealth@nmandd.org",
-  "Geocode": null,
-  "AddressLine1": "Saintfield",
-  "AddressLine3": "Ballynahinch",
+  "Geocode": {
+    "Latitude": "54.4602275",
+    "Longitude": "-5.8367825"
+  },
+  "AddressLine1": "35 Saintfield Mill",
+  "AddressLine2": "Saintfield Parks",
+  "AddressLine3": "Saintfield",
+  "AddressLine4": "Down",
   "PostCode": "BT24 7FH",
   "SchemeType": "FHRS",
   "RatingValue": "5",

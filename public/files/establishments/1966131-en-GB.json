@@ -9,9 +9,13 @@
   "LocalAuthorityWebSite": "http://www.newrymournedown.org",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehealth@nmandd.org",
-  "Geocode": null,
-  "AddressLine1": "Killyleagh",
-  "AddressLine3": "Downpatrick",
+  "Geocode": {
+    "Latitude": "54.400793",
+    "Longitude": "-5.651829"
+  },
+  "AddressLine1": "47 High Street",
+  "AddressLine3": "Killyleagh",
+  "AddressLine4": "Down",
   "PostCode": "BT30 9QF",
   "SchemeType": "FHRS",
   "RatingValue": "5",

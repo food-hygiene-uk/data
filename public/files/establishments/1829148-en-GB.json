@@ -9,9 +9,14 @@
   "LocalAuthorityWebSite": "http://www.newrymournedown.org",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehealth@nmandd.org",
-  "Geocode": null,
-  "AddressLine1": "Dundrum",
-  "AddressLine3": "Newcastle",
+  "Geocode": {
+    "Latitude": "54.2589177",
+    "Longitude": "-5.8418914"
+  },
+  "AddressLine1": "81 Main Street",
+  "AddressLine2": "Dundrum",
+  "AddressLine3": "Dundrum",
+  "AddressLine4": "Down",
   "PostCode": "BT33 0LU",
   "SchemeType": "FHRS",
   "RatingValue": "5",

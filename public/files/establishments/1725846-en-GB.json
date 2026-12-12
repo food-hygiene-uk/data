@@ -9,9 +9,14 @@
   "LocalAuthorityWebSite": "http://www.newrymournedown.org",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehealth@nmandd.org",
-  "Geocode": null,
-  "AddressLine1": "Kilkeel",
-  "AddressLine3": "Newry",
+  "Geocode": {
+    "Latitude": "54.0616856",
+    "Longitude": "-6.0093729"
+  },
+  "AddressLine1": "40 Greencastle Street",
+  "AddressLine2": "Magheramurphy",
+  "AddressLine3": "Kilkeel",
+  "AddressLine4": "Down",
   "PostCode": "BT34 4BH",
   "SchemeType": "FHRS",
   "RatingValue": "5",

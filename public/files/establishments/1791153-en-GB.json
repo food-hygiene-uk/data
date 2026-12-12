@@ -9,9 +9,14 @@
   "LocalAuthorityWebSite": "http://www.newrymournedown.org",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehealth@nmandd.org",
-  "Geocode": null,
-  "AddressLine1": "Saintfield",
-  "AddressLine3": "Ballynahinch",
+  "Geocode": {
+    "Latitude": "54.4459894",
+    "Longitude": "-5.8339874"
+  },
+  "AddressLine1": "154 Listooder Road",
+  "AddressLine2": "Creevyloughgare",
+  "AddressLine3": "Saintfield",
+  "AddressLine4": "Down",
   "PostCode": "BT24 7JA",
   "SchemeType": "FHRS",
   "RatingValue": "5",

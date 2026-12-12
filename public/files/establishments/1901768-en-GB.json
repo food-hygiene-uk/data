@@ -9,9 +9,14 @@
   "LocalAuthorityWebSite": "http://www.newrymournedown.org",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehealth@nmandd.org",
-  "Geocode": null,
-  "AddressLine1": "Ballyhornan",
+  "Geocode": {
+    "Latitude": "54.306574",
+    "Longitude": "-5.5510842"
+  },
+  "AddressLine1": "53 Killard Road",
+  "AddressLine2": "Ballyhornan",
   "AddressLine3": "Downpatrick",
+  "AddressLine4": "Down",
   "PostCode": "BT30 7PQ",
   "SchemeType": "FHRS",
   "RatingValue": "5",
