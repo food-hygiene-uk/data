@@ -1,20 +1,27 @@
 {
   "FHRSID": 1999088,
-  "BusinessName": "Walli’s Chicken",
-  "BusinessType": "Takeaway/sandwich shop",
+  "BusinessName": "Wallis  Chicken",
+  "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "26/00676/COMM",
-  "BusinessTypeID": 7844,
+  "BusinessTypeID": 1,
   "LocalAuthorityCode": "502",
   "LocalAuthorityName": "Barnet",
   "LocalAuthorityWebSite": "http://www.barnet.gov.uk/",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "FoodSafety@barnet.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "10 Sutton Parade",
+  "Geocode": {
+    "Latitude": "51.590083",
+    "Longitude": "-0.223112"
+  },
+  "AddressLine1": "Sutton Parade  Church Road London",
   "PostCode": "NW4 1RR",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "3",
+  "RatingKey": "fhrs_3_en-GB",
+  "RatingDate": "2026-11-14",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 10,
+    "ConfidenceInManagement": 10
+  }
 }
