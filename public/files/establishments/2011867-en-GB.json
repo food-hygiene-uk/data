@@ -9,9 +9,14 @@
   "LocalAuthorityWebSite": "https://www.westnorthants.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "EnvironmentalHealth@westnorthants.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Hawk Road Daventry",
-  "PostCode": "NN11 4LJ",
+  "Geocode": {
+    "Latitude": "52.2576466",
+    "Longitude": "-1.1505924"
+  },
+  "AddressLine1": "Southbrook Junior School Danetre And Southbrook Learning Village Hawke Road",
+  "AddressLine3": "Daventry",
+  "AddressLine4": "West Northamptonshire",
+  "PostCode": "NN11 4LB",
   "SchemeType": "FHRS",
   "RatingValue": "AwaitingInspection",
   "RatingKey": "fhrs_awaitinginspection_en-GB",

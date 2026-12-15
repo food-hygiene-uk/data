@@ -9,14 +9,17 @@
   "LocalAuthorityWebSite": "https://www.dorsetcouncil.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "envhealth@dorsetcouncil.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "50.8754209",
+    "Longitude": "-1.861452"
+  },
+  "AddressLine1": "Cranborne House 10C Moneyfly Road",
+  "AddressLine3": "Verwood",
+  "AddressLine4": "Dorset",
+  "PostCode": "BH31 6BL",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2023-10-11",
-  "Scores": {
-    "Hygiene": 5,
-    "Structural": 5,
-    "ConfidenceInManagement": 5
-  }
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }

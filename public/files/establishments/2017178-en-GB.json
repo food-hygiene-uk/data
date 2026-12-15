@@ -9,7 +9,13 @@
   "LocalAuthorityWebSite": "https://www.sheffield.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "healthprotection@sheffield.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "53.3848217",
+    "Longitude": "-1.4810312"
+  },
+  "AddressLine1": "Apartment 513 Ingot Place 84 Upper Allen Street",
+  "AddressLine4": "Sheffield",
+  "PostCode": "S3 7PT",
   "SchemeType": "FHRS",
   "RatingValue": "AwaitingInspection",
   "RatingKey": "fhrs_awaitinginspection_en-GB",

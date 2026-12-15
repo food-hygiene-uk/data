@@ -1,6 +1,6 @@
 {
   "FHRSID": 2002956,
-  "BusinessName": "Smith and Clay Ltd",
+  "BusinessName": "Smith and Clay",
   "BusinessType": "Retailers - other",
   "LocalAuthorityBusinessID": "FR/000002548",
   "BusinessTypeID": 4613,
@@ -9,11 +9,13 @@
   "LocalAuthorityWebSite": "https://www.westnorthants.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "EnvironmentalHealth@westnorthants.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Cutting Room Forceleap Farm",
-  "AddressLine3": "Newbottle",
-  "AddressLine4": "West Northamptonshire",
-  "PostCode": "NN13 5PJ",
+  "Geocode": {
+    "Latitude": "52.0587946",
+    "Longitude": "-1.3435135"
+  },
+  "AddressLine1": "Countrywide House 23 West Bar Street",
+  "AddressLine3": "Banbury",
+  "PostCode": "OX16 9SA",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

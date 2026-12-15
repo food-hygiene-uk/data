@@ -1,13 +1,13 @@
 {
   "FHRSID": 2005828,
-  "BusinessName": "Fresh munch",
+  "BusinessName": "Fresh munch / Pizza Base K Krispy Fried Chicken",
   "BusinessType": "Other catering premises",
   "LocalAuthorityBusinessID": "PI/000710360",
   "BusinessTypeID": 7841,
   "LocalAuthorityCode": "402",
   "LocalAuthorityName": "Birmingham",
   "LocalAuthorityWebSite": "http://www.birmingham.gov.uk/environmental-health",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Admin.EH@birmingham.gov.uk",
   "Geocode": {
     "Latitude": "52.483183",
@@ -17,8 +17,12 @@
   "AddressLine2": "Birmingham",
   "PostCode": "B9 5LW",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "0",
+  "RatingKey": "fhrs_0_en-GB",
+  "RatingDate": "2026-11-09",
+  "Scores": {
+    "Hygiene": 25,
+    "Structural": 25,
+    "ConfidenceInManagement": 30
+  }
 }
