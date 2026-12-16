@@ -7,17 +7,24 @@
   "LocalAuthorityCode": "555",
   "LocalAuthorityName": "Caerphilly",
   "LocalAuthorityWebSite": "http://www.caerphilly.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "FoodHealthSafety@CAERPHILLY.GOV.UK",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.6602993",
+    "Longitude": "-3.187924"
+  },
   "AddressLine1": "Unit 11",
-  "AddressLine2": "Block G",
-  "AddressLine3": "Penmaen Industrial Estate",
-  "AddressLine4": "Penmaen",
+  "AddressLine2": "Block G  Penmaen Industrial Estate",
+  "AddressLine3": "Pontllanfraith",
+  "AddressLine4": "Blackwood",
   "PostCode": "NP12 2DQ",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_ratingawaited_cy-gb",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "1",
+  "RatingKey": "fhrs_1_cy-gb",
+  "RatingDate": "2026-11-10",
+  "Scores": {
+    "Hygiene": 15,
+    "Structural": 15,
+    "ConfidenceInManagement": 20
+  }
 }

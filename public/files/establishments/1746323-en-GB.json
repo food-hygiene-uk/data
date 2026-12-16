@@ -9,9 +9,14 @@
   "LocalAuthorityWebSite": "http://www.denbighshire.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.safety@denbighshire.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Llandegla",
+  "Geocode": {
+    "Latitude": "53.05723",
+    "Longitude": "-3.205991"
+  },
+  "AddressLine1": "Crown Hotel",
+  "AddressLine2": "Llandegla",
   "AddressLine3": "Wrexham",
+  "AddressLine4": "Denbighshire",
   "PostCode": "LL11 3AD",
   "SchemeType": "FHRS",
   "RatingValue": "5",

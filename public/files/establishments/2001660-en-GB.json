@@ -10,15 +10,20 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@sthelens.gov.uk",
   "Geocode": {
-    "Latitude": "53.454224",
-    "Longitude": "-2.646444"
+    "Latitude": "53.4540317",
+    "Longitude": "-2.6464125"
   },
-  "AddressLine2": "66 Crown Street",
-  "AddressLine3": "Newton Le Willows",
+  "AddressLine1": "66 Crown Street",
+  "AddressLine2": "Newton Le Willows",
+  "AddressLine3": "St Helens",
   "PostCode": "WA12 9DA",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-19",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }

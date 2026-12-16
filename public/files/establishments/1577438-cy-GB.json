@@ -9,10 +9,15 @@
   "LocalAuthorityWebSite": "http://www.denbighshire.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.safety@denbighshire.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Rhewl Llantysilio",
+  "Geocode": {
+    "Latitude": "52.993861",
+    "Longitude": "-3.225427"
+  },
+  "AddressLine1": "Sun Inn",
+  "AddressLine2": "Rhewl",
   "AddressLine3": "Llangollen",
-  "PostCode": "Ll207YT",
+  "AddressLine4": "Denbighshire",
+  "PostCode": "LL20 7YT",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_cy-gb",

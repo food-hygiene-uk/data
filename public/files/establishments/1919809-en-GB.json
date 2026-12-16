@@ -1,6 +1,6 @@
 {
   "FHRSID": 1919809,
-  "BusinessName": "The Co-op",
+  "BusinessName": "The Co-Operative Food",
   "BusinessType": "Retailers - supermarkets/hypermarkets",
   "LocalAuthorityBusinessID": "A41GSH637W/1",
   "BusinessTypeID": 7840,
@@ -9,11 +9,14 @@
   "LocalAuthorityWebSite": "http://www.sthelens.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@sthelens.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "637 Warrington Road",
-  "AddressLine3": "Rainhill",
-  "AddressLine4": "Prescot",
-  "PostCode": "L354LY",
+  "Geocode": {
+    "Latitude": "53.4120627",
+    "Longitude": "-2.7563788"
+  },
+  "AddressLine1": "Central Co Op 637 Warrington Road",
+  "AddressLine2": "Rainhill",
+  "AddressLine3": "St Helens",
+  "PostCode": "L35 4LY",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

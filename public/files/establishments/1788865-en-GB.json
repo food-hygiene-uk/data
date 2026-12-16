@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.sthelens.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@sthelens.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "15-17 King Street",
+  "Geocode": {
+    "Latitude": "53.4541897",
+    "Longitude": "-2.7407232"
+  },
+  "AddressLine1": "Everlast Fitness Club 17 King Street",
   "AddressLine3": "St Helens",
-  "PostCode": "WA10 2LE",
+  "PostCode": "WA10 2JZ",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

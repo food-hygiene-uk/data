@@ -7,22 +7,23 @@
   "LocalAuthorityCode": "405",
   "LocalAuthorityName": "Bury",
   "LocalAuthorityWebSite": "http://www.bury.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Commercial@bury.gov.uk",
   "Geocode": {
-    "Latitude": "53.638112",
-    "Longitude": "-2.303136"
+    "Latitude": "53.6416622",
+    "Longitude": "-2.303037"
   },
-  "AddressLine2": "Manchester Road",
+  "AddressLine2": "206-210 Manchester Road",
   "AddressLine3": "Ramsbottom",
-  "AddressLine4": "Greater Manchester",
+  "AddressLine4": "Bury",
+  "PostCode": "BL9 5NP",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2023-10-19",
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2026-11-24",
   "Scores": {
-    "Hygiene": 5,
-    "Structural": 5,
-    "ConfidenceInManagement": 5
+    "Hygiene": 0,
+    "Structural": 10,
+    "ConfidenceInManagement": 10
   }
 }

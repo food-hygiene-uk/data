@@ -9,9 +9,11 @@
   "LocalAuthorityWebSite": "http://www.sthelens.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@sthelens.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "St Helens Christian Life Centre",
-  "AddressLine2": "Atherton Street",
+  "Geocode": {
+    "Latitude": "53.4576026",
+    "Longitude": "-2.7437694"
+  },
+  "AddressLine1": "Cafe The Hope Centre For Homeless People Atherton Street",
   "AddressLine3": "St Helens",
   "PostCode": "WA10 2DT",
   "SchemeType": "FHRS",

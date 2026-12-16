@@ -9,9 +9,14 @@
   "LocalAuthorityWebSite": "http://www.denbighshire.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.safety@denbighshire.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Rhewl",
+  "Geocode": {
+    "Latitude": "53.132152",
+    "Longitude": "-3.331417"
+  },
+  "AddressLine1": "Drovers Arms",
+  "AddressLine2": "Rhewl",
   "AddressLine3": "Ruthin",
+  "AddressLine4": "Denbighshire",
   "PostCode": "LL15 2UD",
   "SchemeType": "FHRS",
   "RatingValue": "5",

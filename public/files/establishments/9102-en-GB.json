@@ -7,7 +7,7 @@
   "LocalAuthorityCode": "306",
   "LocalAuthorityName": "Epsom and Ewell",
   "LocalAuthorityWebSite": "http://www.epsom-ewell.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehpublichealth@epsom-ewell.gov.uk",
   "Geocode": {
     "Latitude": "51.33244",
@@ -19,12 +19,12 @@
   "AddressLine4": "Epsom",
   "PostCode": "KT18 5DB",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2024-10-07",
+  "RatingValue": "2",
+  "RatingKey": "fhrs_2_en-GB",
+  "RatingDate": "2026-11-10",
   "Scores": {
-    "Hygiene": 5,
-    "Structural": 5,
-    "ConfidenceInManagement": 5
+    "Hygiene": 10,
+    "Structural": 15,
+    "ConfidenceInManagement": 10
   }
 }

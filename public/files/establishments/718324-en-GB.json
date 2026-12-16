@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.sthelens.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@sthelens.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Costa Coffee Tesco Store",
-  "AddressLine2": "Bellerophon Way",
-  "AddressLine3": "Haydock",
+  "Geocode": {
+    "Latitude": "53.4649222",
+    "Longitude": "-2.6655847"
+  },
+  "AddressLine1": "Costa Coffee Tesco Store 2 Bellerophon Way",
+  "AddressLine2": "Haydock",
+  "AddressLine3": "St Helens",
   "PostCode": "WA11 0GT",
   "SchemeType": "FHRS",
   "RatingValue": "5",

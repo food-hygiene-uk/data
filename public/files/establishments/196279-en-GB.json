@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.sthelens.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@sthelens.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Car Park At Former St Catherines Secure Unit",
-  "AddressLine2": "Blackbrook Road",
+  "Geocode": {
+    "Latitude": "53.4640486",
+    "Longitude": "-2.7050459"
+  },
+  "AddressLine1": "St Catherines Secure Centre Blackbrook Road",
   "AddressLine3": "St Helens",
+  "PostCode": "WA11 9RJ",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

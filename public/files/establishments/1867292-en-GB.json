@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.sthelens.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@sthelens.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Holy Trinity Rectory",
-  "AddressLine2": "76 Rectory Road",
-  "AddressLine3": "Ashton In Makerfield",
+  "Geocode": {
+    "Latitude": "53.4989779",
+    "Longitude": "-2.667476"
+  },
+  "AddressLine1": "The Rectory 76 Rectory Road",
+  "AddressLine2": "Ashton In Makerfield",
+  "AddressLine3": "St Helens",
   "PostCode": "WN4 0QF",
   "SchemeType": "FHRS",
   "RatingValue": "5",

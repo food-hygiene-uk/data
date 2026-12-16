@@ -1,22 +1,29 @@
 {
   "FHRSID": 2014086,
   "BusinessName": "Cakes & Dreams Limited",
-  "BusinessType": "Manufacturers/packers",
+  "BusinessType": "Distributors/Transporters",
   "LocalAuthorityBusinessID": "A22HSHUNIT/1",
-  "BusinessTypeID": 7839,
+  "BusinessTypeID": 7,
   "LocalAuthorityCode": "421",
   "LocalAuthorityName": "St Helens",
   "LocalAuthorityWebSite": "http://www.sthelens.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@sthelens.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "Unit 4 & 6 Old Boston Trading Estate",
-  "AddressLine3": "Wilcock Road",
-  "AddressLine4": "Haydock",
+  "Geocode": {
+    "Latitude": "53.4745759",
+    "Longitude": "-2.6409066"
+  },
+  "AddressLine1": "Unit 4 The Willows Old Boston Trading Estate Wilcock Road",
+  "AddressLine2": "Haydock",
+  "AddressLine3": "St Helens",
   "PostCode": "WA11 9SR",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-09",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

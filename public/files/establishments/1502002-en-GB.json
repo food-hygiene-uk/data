@@ -9,11 +9,13 @@
   "LocalAuthorityWebSite": "http://www.sthelens.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@sthelens.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Ash Meadow School",
-  "AddressLine2": "Jubits Lane",
-  "AddressLine3": "Clock Face",
-  "AddressLine4": "St Helens",
+  "Geocode": {
+    "Latitude": "53.41767286",
+    "Longitude": "-2.72445388"
+  },
+  "AddressLine1": "Ash Meadow School Jubits Lane",
+  "AddressLine2": "Clock Face",
+  "AddressLine3": "St Helens",
   "PostCode": "WA9 4RT",
   "SchemeType": "FHRS",
   "RatingValue": "5",

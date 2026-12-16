@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.sthelens.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@sthelens.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Indian Palace Restaurant",
-  "AddressLine2": "4 Branchway",
-  "AddressLine3": "Haydock",
+  "Geocode": {
+    "Latitude": "53.466233",
+    "Longitude": "-2.6681103"
+  },
+  "AddressLine1": "4 Branchway",
+  "AddressLine2": "Haydock",
+  "AddressLine3": "St Helens",
   "PostCode": "WA11 0QW",
   "SchemeType": "FHRS",
   "RatingValue": "4",

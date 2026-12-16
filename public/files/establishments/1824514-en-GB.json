@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.sthelens.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@sthelens.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Victoria Carehome",
-  "AddressLine2": "Victoria Street",
-  "AddressLine3": "Rainford",
+  "Geocode": {
+    "Latitude": "53.5046934",
+    "Longitude": "-2.7900971"
+  },
+  "AddressLine1": "1 Victoria House Victoria Street",
+  "AddressLine2": "Rainford",
+  "AddressLine3": "St Helens",
   "PostCode": "WA11 8DA",
   "SchemeType": "FHRS",
   "RatingValue": "5",

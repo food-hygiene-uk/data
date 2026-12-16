@@ -1,6 +1,6 @@
 {
   "FHRSID": 1886047,
-  "BusinessName": "T & K RESTAURANT",
+  "BusinessName": "T & K Restaurant",
   "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "B17HSH8BAR/2",
   "BusinessTypeID": 1,
@@ -9,9 +9,11 @@
   "LocalAuthorityWebSite": "http://www.sthelens.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@sthelens.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "The Barrow Cafe Limited",
-  "AddressLine2": "8 Barrow Street",
+  "Geocode": {
+    "Latitude": "53.4530205",
+    "Longitude": "-2.7372033"
+  },
+  "AddressLine1": "8 Barrow Street",
   "AddressLine3": "St Helens",
   "PostCode": "WA10 1RX",
   "SchemeType": "FHRS",

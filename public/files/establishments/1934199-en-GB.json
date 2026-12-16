@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.sthelens.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@sthelens.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "Church Square",
+  "Geocode": {
+    "Latitude": "53.45193087",
+    "Longitude": "-2.73476966"
+  },
+  "AddressLine1": "St Helens C Of E Parish Church Church Square",
   "AddressLine3": "St Helens",
-  "PostCode": "WA101AF",
+  "PostCode": "WA10 1AF",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

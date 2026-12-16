@@ -9,9 +9,14 @@
   "LocalAuthorityWebSite": "http://www.denbighshire.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.safety@denbighshire.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Llanrhaeadr",
+  "Geocode": {
+    "Latitude": "53.1742504",
+    "Longitude": "-3.3821011"
+  },
+  "AddressLine1": "The Oaks",
+  "AddressLine2": "Llanrhaeadr",
   "AddressLine3": "Denbigh",
+  "AddressLine4": "Denbighshire",
   "PostCode": "LL16 4NG",
   "SchemeType": "FHRS",
   "RatingValue": "5",

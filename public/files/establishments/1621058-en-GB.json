@@ -9,9 +9,13 @@
   "LocalAuthorityWebSite": "http://www.denbighshire.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.safety@denbighshire.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "War Memorial Court Grange Road",
+  "Geocode": {
+    "Latitude": "53.320581",
+    "Longitude": "-3.477169"
+  },
+  "AddressLine1": "Hafan Deg War Memorial Court",
   "AddressLine3": "Rhyl",
+  "AddressLine4": "Denbighshire",
   "PostCode": "LL18 4BS",
   "SchemeType": "FHRS",
   "RatingValue": "5",
