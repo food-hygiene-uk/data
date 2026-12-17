@@ -1,6 +1,6 @@
 {
   "FHRSID": 1286421,
-  "BusinessName": "Presitige Auctions Coffee Shop",
+  "BusinessName": "Prestige Auction House Coffee Shop",
   "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "61756",
   "BusinessTypeID": 1,
@@ -9,14 +9,17 @@
   "LocalAuthorityWebSite": "http://www.nelincs.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmental.health@nelincs.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "Cleethorpe Road",
+  "Geocode": {
+    "Latitude": "53.5748568",
+    "Longitude": "-0.069482"
+  },
+  "AddressLine2": "169 - 177 Cleethorpe Road",
   "AddressLine4": "Grimsby",
   "PostCode": "DN31 3AX",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2022-02-08",
+  "RatingDate": "2026-11-27",
   "Scores": {
     "Hygiene": 0,
     "Structural": 0,

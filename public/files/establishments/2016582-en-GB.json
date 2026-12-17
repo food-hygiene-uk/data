@@ -18,8 +18,12 @@
   "AddressLine3": "Solihull",
   "PostCode": "B90 3AG",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "0",
+  "RatingKey": "fhrs_0_en-GB",
+  "RatingDate": "2026-11-04",
+  "Scores": {
+    "Hygiene": 25,
+    "Structural": 20,
+    "ConfidenceInManagement": 30
+  }
 }

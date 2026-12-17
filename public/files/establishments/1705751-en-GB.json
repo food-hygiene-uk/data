@@ -1,6 +1,6 @@
 {
   "FHRSID": 1705751,
-  "BusinessName": "Braeburn B&B",
+  "BusinessName": "Braeburn Guest House",
   "BusinessType": "Hotel/bed & breakfast/guest house",
   "LocalAuthorityBusinessID": "19544",
   "BusinessTypeID": 7842,
@@ -9,10 +9,14 @@
   "LocalAuthorityWebSite": "http://www.highland.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "env.health@highland.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "56.8455984",
+    "Longitude": "-5.1059693"
+  },
+  "AddressLine1": "Braeburn",
   "AddressLine2": "Badabrie",
-  "AddressLine3": "Banavie",
-  "AddressLine4": "Fort William Inverness-Shire",
+  "AddressLine3": "Corpach",
+  "AddressLine4": "Fort William",
   "PostCode": "PH33 7LX",
   "SchemeType": "FHIS",
   "RatingValue": "Pass",

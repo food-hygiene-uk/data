@@ -1,6 +1,6 @@
 {
   "FHRSID": 1956229,
-  "BusinessName": "Dini Dawgs",
+  "BusinessName": "Dino Dawgs",
   "BusinessType": "Mobile caterer",
   "LocalAuthorityBusinessID": "KTXBMP-2M4LXV-JTNBQ2",
   "BusinessTypeID": 7846,
@@ -9,16 +9,14 @@
   "LocalAuthorityWebSite": "http://www.nelincs.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmental.health@nelincs.gov.uk",
-  "Geocode": {
-    "Latitude": "53.5349268",
-    "Longitude": "-0.0152098"
-  },
-  "AddressLine2": "55 Lidgard Road",
-  "AddressLine4": "Humberston",
-  "PostCode": "DN36 4XJ",
+  "Geocode": null,
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-25",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

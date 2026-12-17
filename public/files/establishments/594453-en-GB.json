@@ -1,22 +1,28 @@
 {
   "FHRSID": 594453,
-  "BusinessName": "Rigwood Children's Home",
-  "BusinessType": "Hospitals/Childcare/Caring Premises",
+  "BusinessName": "Rigwood House",
+  "BusinessType": "School/college/university",
   "LocalAuthorityBusinessID": "63988",
-  "BusinessTypeID": 5,
+  "BusinessTypeID": 7845,
   "LocalAuthorityCode": "860",
   "LocalAuthorityName": "Redcar and Cleveland",
   "LocalAuthorityWebSite": "http://www.redcar-cleveland.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food_team@redcar-cleveland.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "54.572781",
+    "Longitude": "-0.971866"
+  },
+  "AddressLine2": "Saltburn Lane",
+  "AddressLine3": "Saltburn By The Sea",
+  "PostCode": "TS12 1HE",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2023-07-03",
+  "RatingDate": "2026-12-09",
   "Scores": {
-    "Hygiene": 0,
-    "Structural": 0,
+    "Hygiene": 5,
+    "Structural": 5,
     "ConfidenceInManagement": 5
   }
 }

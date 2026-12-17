@@ -1,6 +1,6 @@
 {
   "FHRSID": 2017257,
-  "BusinessName": "Melexie's Grill",
+  "BusinessName": "Melexie's Grill \\& Puttu Hut",
   "BusinessType": "Takeaway/sandwich shop",
   "LocalAuthorityBusinessID": "26/00615/COM",
   "BusinessTypeID": 7844,
@@ -17,8 +17,12 @@
   "AddressLine2": "Carshalton",
   "PostCode": "SM5 3JJ",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-09",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }

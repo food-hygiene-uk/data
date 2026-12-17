@@ -9,11 +9,14 @@
   "LocalAuthorityWebSite": "http://www.highland.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "env.health@highland.gov.uk",
-  "Geocode": null,
-  "AddressLine2": "Brackla Farm",
-  "AddressLine3": "Cawdor",
+  "Geocode": {
+    "Latitude": "57.5395001",
+    "Longitude": "-3.8997997"
+  },
+  "AddressLine1": "Brackla Farm",
+  "AddressLine3": "Brackla",
   "AddressLine4": "Nairn",
-  "PostCode": "IV12 SQY",
+  "PostCode": "IV12 5QY",
   "SchemeType": "FHIS",
   "RatingValue": "Awaiting Inspection",
   "RatingKey": "fhis_awaiting_inspection_en-GB",

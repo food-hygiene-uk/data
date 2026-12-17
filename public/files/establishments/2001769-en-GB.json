@@ -9,18 +9,14 @@
   "LocalAuthorityWebSite": "http://www.fenland.gov.uk/article/2117/Food-Safety",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalservicerequests@fenland.gov.uk",
-  "Geocode": {
-    "Latitude": "52.5607067",
-    "Longitude": "-0.0644972"
-  },
-  "AddressLine1": "146 March Road",
-  "AddressLine2": "Coates",
-  "AddressLine3": "Peterborough",
-  "AddressLine4": "Cambridgeshire",
-  "PostCode": "PE7 2BY",
+  "Geocode": null,
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-01",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

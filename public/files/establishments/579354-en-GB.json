@@ -9,7 +9,14 @@
   "LocalAuthorityWebSite": "http://www.newforest.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "hygiene.rating@nfdc.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "50.89963",
+    "Longitude": "-1.627804"
+  },
+  "AddressLine1": "STONEY CROSS PLAIN ROAD",
+  "AddressLine2": "STONEY CROSS",
+  "AddressLine3": "LYNDHURST",
+  "PostCode": "SO43 7GP",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

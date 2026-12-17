@@ -13,14 +13,18 @@
     "Latitude": "52.3907208",
     "Longitude": "1.577391"
   },
-  "AddressLine1": "Unit 2I",
+  "AddressLine1": "Unit 2",
   "AddressLine2": "The Depot",
   "AddressLine3": "London Road",
   "AddressLine4": "Brampton",
   "PostCode": "NR34 8DQ",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-04",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 5
+  }
 }

@@ -9,10 +9,22 @@
   "LocalAuthorityWebSite": "http://www.eastsuffolk.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodandsafety@eastsuffolk.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.1174462",
+    "Longitude": "1.3212092"
+  },
+  "AddressLine1": "Foxburrow Farm",
+  "AddressLine2": "Foxburrow Hall Road",
+  "AddressLine3": "Melton",
+  "AddressLine4": "Woodbridge",
+  "PostCode": "IP12 1NA",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-08",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 5,
+    "ConfidenceInManagement": 0
+  }
 }

@@ -9,7 +9,14 @@
   "LocalAuthorityWebSite": "http://www.hillingdon.gov.uk/foodsafety",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodhealthandsafety@hillingdon.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.470371",
+    "Longitude": "-0.458483"
+  },
+  "AddressLine1": "Terminal 3 Departures Level",
+  "AddressLine2": "Canberra Road",
+  "AddressLine4": "London Heathrow Airport",
+  "PostCode": "TW6 1QG",
   "SchemeType": "FHRS",
   "RatingValue": "3",
   "RatingKey": "fhrs_3_en-GB",

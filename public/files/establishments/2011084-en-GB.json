@@ -1,13 +1,13 @@
 {
   "FHRSID": 2011084,
-  "BusinessName": "RISE & BUN - SPECIALTY BUN BAKERY - SOHO",
+  "BusinessName": "RISE & BUN",
   "BusinessType": "Retailers - other",
   "LocalAuthorityBusinessID": "BQWCEE-FTRXLQ-5A6LG3",
   "BusinessTypeID": 4613,
   "LocalAuthorityCode": "533",
   "LocalAuthorityName": "Westminster",
   "LocalAuthorityWebSite": "http://www.westminster.gov.uk/",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodsafety@westminster.gov.uk",
   "Geocode": {
     "Latitude": "51.5113918",
@@ -17,8 +17,12 @@
   "AddressLine3": "LONDON",
   "PostCode": "W1F 9JG",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "3",
+  "RatingKey": "fhrs_3_en-GB",
+  "RatingDate": "2026-11-11",
+  "Scores": {
+    "Hygiene": 10,
+    "Structural": 10,
+    "ConfidenceInManagement": 10
+  }
 }
