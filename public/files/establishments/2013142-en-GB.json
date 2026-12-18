@@ -1,6 +1,6 @@
 {
   "FHRSID": 2013142,
-  "BusinessName": "Food & Drinks By Quinny",
+  "BusinessName": "Food \\& Drink By Quinny",
   "BusinessType": "Mobile caterer",
   "LocalAuthorityBusinessID": "000437-26",
   "BusinessTypeID": 7846,
@@ -16,8 +16,12 @@
   "AddressLine4": "Sunderland",
   "PostCode": "SR4 6TQ",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-09",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

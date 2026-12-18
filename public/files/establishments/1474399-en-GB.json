@@ -7,7 +7,7 @@
   "LocalAuthorityCode": "067",
   "LocalAuthorityName": "High Peak",
   "LocalAuthorityWebSite": "http://www.highpeak.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "envhealth@highpeak.gov.uk",
   "Geocode": {
     "Latitude": "53.2599005",
@@ -18,12 +18,12 @@
   "AddressLine3": "Derbyshire",
   "PostCode": "SK17 6AW",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2025-01-16",
+  "RatingValue": "3",
+  "RatingKey": "fhrs_3_en-GB",
+  "RatingDate": "2026-11-12",
   "Scores": {
-    "Hygiene": 5,
-    "Structural": 5,
-    "ConfidenceInManagement": 5
+    "Hygiene": 10,
+    "Structural": 10,
+    "ConfidenceInManagement": 10
   }
 }

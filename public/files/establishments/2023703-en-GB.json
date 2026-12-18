@@ -10,15 +10,19 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "Food.Concerns@royalgreenwich.gov.uk",
   "Geocode": {
-    "Latitude": "51.5002365",
-    "Longitude": "0.0035616"
+    "Latitude": "51.503409",
+    "Longitude": "0.0046499"
   },
-  "AddressLine1": "Unit 1 North Greenwich Transport Interchange 5 Millennium Way",
+  "AddressLine1": "23 Entertainment Avenue",
   "AddressLine3": "Greenwich",
-  "PostCode": "SE10 0PH",
+  "PostCode": "SE10 0DY",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-04",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

@@ -7,7 +7,7 @@
   "LocalAuthorityCode": "527",
   "LocalAuthorityName": "Richmond-Upon-Thames",
   "LocalAuthorityWebSite": "http://www.richmond.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodandsafety@regulatoryservices.london",
   "Geocode": {
     "Latitude": "51.4212461",
@@ -18,12 +18,12 @@
   "AddressLine4": "Richmond Upon Thames",
   "PostCode": "TW11 9JD",
   "SchemeType": "FHRS",
-  "RatingValue": "1",
-  "RatingKey": "fhrs_1_en-GB",
-  "RatingDate": "2025-09-10",
+  "RatingValue": "3",
+  "RatingKey": "fhrs_3_en-GB",
+  "RatingDate": "2026-11-12",
   "Scores": {
-    "Hygiene": 0,
+    "Hygiene": 10,
     "Structural": 5,
-    "ConfidenceInManagement": 20
+    "ConfidenceInManagement": 10
   }
 }

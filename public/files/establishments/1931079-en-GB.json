@@ -9,10 +9,17 @@
   "LocalAuthorityWebSite": "http://www.runnymede.gov.uk/portal/site/runnymede",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@runnymede.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.384693",
+    "Longitude": "-0.4917989"
+  },
+  "AddressLine1": "Unit 7",
+  "AddressLine2": "Chertsey Industrial Park",
+  "AddressLine4": "Ford Road",
+  "PostCode": "KT16 8HG",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
   "RatingDate": null,
   "Scores": null
 }

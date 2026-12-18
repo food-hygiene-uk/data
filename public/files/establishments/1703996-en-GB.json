@@ -7,7 +7,7 @@
   "LocalAuthorityCode": "112",
   "LocalAuthorityName": "Castle Point",
   "LocalAuthorityWebSite": "http://www.castlepoint.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@castlepoint.gov.uk",
   "Geocode": {
     "Latitude": "51.5520027",
@@ -19,12 +19,12 @@
   "AddressLine4": "Benfleet",
   "PostCode": "SS7 5JA",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2025-06-02",
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2026-11-12",
   "Scores": {
-    "Hygiene": 0,
-    "Structural": 0,
+    "Hygiene": 10,
+    "Structural": 5,
     "ConfidenceInManagement": 0
   }
 }

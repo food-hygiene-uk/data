@@ -10,13 +10,20 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food@lincoln.gov.uk",
   "Geocode": {
-    "Latitude": "53.2280324",
-    "Longitude": "-0.53861801"
+    "Latitude": "53.227550000032",
+    "Longitude": "-0.538770150466865"
   },
+  "AddressLine1": "City Square",
   "AddressLine2": "Sincil Street",
+  "AddressLine3": "Lincoln",
+  "AddressLine4": "Lincolnshire",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-08",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

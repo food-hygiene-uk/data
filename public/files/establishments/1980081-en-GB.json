@@ -1,6 +1,6 @@
 {
   "FHRSID": 1980081,
-  "BusinessName": "Fordhall Farm Event Caterers Ltd",
+  "BusinessName": "Fordhall Farm - Hog roast",
   "BusinessType": "Mobile caterer",
   "LocalAuthorityBusinessID": "77596",
   "BusinessTypeID": 7846,
@@ -19,8 +19,12 @@
   "AddressLine4": "Manchester",
   "PostCode": "M16 0RA",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-08",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

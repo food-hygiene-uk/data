@@ -1,18 +1,22 @@
 {
   "FHRSID": 2015060,
-  "BusinessName": "Hanna's Ethiopian traditions",
+  "BusinessName": "Hanna's Ethiopian Traditions",
   "BusinessType": "Mobile caterer",
   "LocalAuthorityBusinessID": "2303088512404469",
   "BusinessTypeID": 7846,
   "LocalAuthorityCode": "892",
   "LocalAuthorityName": "Torbay",
   "LocalAuthorityWebSite": "http://www.torbay.gov.uk/",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.safety@torbay.gov.uk",
   "Geocode": null,
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2026-11-16",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 5,
+    "ConfidenceInManagement": 10
+  }
 }

@@ -9,9 +9,12 @@
   "LocalAuthorityWebSite": "http://www.towerhamlets.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodsafety@towerhamlets.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.520483",
+    "Longitude": "-0.071955"
+  },
   "AddressLine1": "UpMarket Food Hall",
-  "AddressLine2": "83 Hanbury Street",
+  "AddressLine2": "83 Brick Lane",
   "AddressLine3": "London",
   "PostCode": "E1 6QR",
   "SchemeType": "FHRS",

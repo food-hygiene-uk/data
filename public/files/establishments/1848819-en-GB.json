@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "http://www.merton.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodandsafety@regulatoryservices.london",
-  "Geocode": null,
-  "AddressLine1": "Kingston Service Station",
+  "Geocode": {
+    "Latitude": "51.3987405",
+    "Longitude": "-0.2436452"
+  },
+  "AddressLine1": "2 - 6 Malden Way",
   "AddressLine3": "New Malden",
   "AddressLine4": "Merton",
   "PostCode": "KT3 6HF",

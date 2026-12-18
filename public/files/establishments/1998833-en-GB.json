@@ -1,6 +1,6 @@
 {
   "FHRSID": 1998833,
-  "BusinessName": "Lost Honey Co / Sea Island Coffee",
+  "BusinessName": "Sea Island Coffee",
   "BusinessType": "Retailers - other",
   "LocalAuthorityBusinessID": "INSPF/26/379318",
   "BusinessTypeID": 4613,
@@ -16,8 +16,12 @@
   "AddressLine1": "164 Old Brompton Road",
   "AddressLine2": "LONDON",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-09",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }
