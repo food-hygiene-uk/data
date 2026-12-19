@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "http://www.torbay.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.safety@torbay.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Breakwater Beach Bistro Berry Head Road Berry Head With Furzeham Brixham Torbay Brixham",
+  "Geocode": {
+    "Latitude": "50.39917325",
+    "Longitude": "-3.5051085"
+  },
+  "AddressLine1": "Berry Head Road Brixham",
   "PostCode": "TQ5 9AF",
   "SchemeType": "FHRS",
   "RatingValue": "5",

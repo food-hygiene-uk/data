@@ -7,7 +7,7 @@
   "LocalAuthorityCode": "055",
   "LocalAuthorityName": "Cumberland",
   "LocalAuthorityWebSite": "http://www.cumberland.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@cumberland.gov.uk",
   "Geocode": null,
   "AddressLine1": "CUMBERLAND INN",
@@ -17,10 +17,10 @@
   "SchemeType": "FHRS",
   "RatingValue": "4",
   "RatingKey": "fhrs_4_en-GB",
-  "RatingDate": "2023-02-02",
+  "RatingDate": "2026-11-13",
   "Scores": {
-    "Hygiene": 5,
-    "Structural": 0,
-    "ConfidenceInManagement": 10
+    "Hygiene": 10,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
   }
 }

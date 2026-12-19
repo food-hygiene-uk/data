@@ -1,6 +1,6 @@
 {
   "FHRSID": 1973990,
-  "BusinessName": "Connect Catering Ltd",
+  "BusinessName": "Connect Catering @ Brantridge School",
   "BusinessType": "School/college/university",
   "LocalAuthorityBusinessID": "CP/26/0193",
   "BusinessTypeID": 7845,
@@ -19,8 +19,12 @@
   "AddressLine4": "Staplefield",
   "PostCode": "RH17 6EQ",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-07",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 5,
+    "ConfidenceInManagement": 0
+  }
 }

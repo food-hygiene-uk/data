@@ -1,6 +1,6 @@
 {
   "FHRSID": 2001994,
-  "BusinessName": "One and Done Food @ Bar 1",
+  "BusinessName": "One and Done Food",
   "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "68229",
   "BusinessTypeID": 1,
@@ -18,8 +18,12 @@
   "AddressLine4": "Great Yarmouth",
   "PostCode": "NR31 6DA",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-08",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 5,
+    "ConfidenceInManagement": 0
+  }
 }
