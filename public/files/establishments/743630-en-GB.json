@@ -9,16 +9,18 @@
   "LocalAuthorityWebSite": "http://www.wirral.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@wirral.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Benty Farm",
-  "AddressLine2": "10 School Lane",
+  "Geocode": {
+    "Latitude": "53.3566664",
+    "Longitude": "-3.134776"
+  },
+  "AddressLine1": "9 School Lane",
   "AddressLine3": "Thurstaston",
   "AddressLine4": "Wirral",
   "PostCode": "CH61 0HH",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2024-12-30",
+  "RatingDate": "2026-12-16",
   "Scores": {
     "Hygiene": 5,
     "Structural": 5,
