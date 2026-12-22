@@ -1,6 +1,6 @@
 {
   "FHRSID": 1229915,
-  "BusinessName": "St Georges School",
+  "BusinessName": "St George's School Ascot",
   "BusinessType": "Other catering premises",
   "LocalAuthorityBusinessID": "27150/2000/2/000",
   "BusinessTypeID": 7841,
@@ -10,15 +10,20 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "commercial.services@rbwm.gov.uk",
   "Geocode": {
-    "Latitude": "51.4082183837891",
-    "Longitude": "-0.666254997253418"
+    "Latitude": "51.40802724",
+    "Longitude": "-0.66429006"
   },
-  "AddressLine1": "Wells Lane",
-  "AddressLine2": "Ascot",
+  "AddressLine1": "St Georges School",
+  "AddressLine2": "Wells Lane",
+  "AddressLine3": "Ascot",
   "PostCode": "SL5 7DZ",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2026-06-02",
-  "Scores": null
+  "RatingDate": "2026-11-26",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 5
+  }
 }

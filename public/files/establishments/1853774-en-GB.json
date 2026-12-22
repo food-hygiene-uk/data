@@ -7,23 +7,20 @@
   "LocalAuthorityCode": "507",
   "LocalAuthorityName": "Croydon",
   "LocalAuthorityWebSite": "http://www.croydon.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.safety@croydon.gov.uk",
-  "Geocode": {
-    "Latitude": "51.3801727294922",
-    "Longitude": "-0.0975539982318878"
-  },
-  "AddressLine1": "St Marys Roman Catholic High School",
+  "Geocode": null,
+  "AddressLine1": "St Marys Catholic High School",
   "AddressLine2": "Woburn Road",
   "AddressLine3": "Croydon",
-  "PostCode": "CR0 2AB",
+  "PostCode": "CR9 2EE",
   "SchemeType": "FHRS",
-  "RatingValue": "3",
-  "RatingKey": "fhrs_3_en-GB",
-  "RatingDate": "2025-06-18",
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2026-11-30",
   "Scores": {
-    "Hygiene": 5,
+    "Hygiene": 0,
     "Structural": 10,
-    "ConfidenceInManagement": 10
+    "ConfidenceInManagement": 5
   }
 }

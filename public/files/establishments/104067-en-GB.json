@@ -9,10 +9,12 @@
   "LocalAuthorityWebSite": "http://www.bedford.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehadmin@bedford.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.092812",
+    "Longitude": "-0.4157601"
+  },
   "AddressLine1": "VILLAGE HALL WOOD LANE",
   "AddressLine3": "COTTON END",
-  "AddressLine4": "BEDFORD",
   "PostCode": "MK45 3AN",
   "SchemeType": "FHRS",
   "RatingValue": "5",

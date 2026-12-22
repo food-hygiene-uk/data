@@ -1,6 +1,6 @@
 {
   "FHRSID": 2008619,
-  "BusinessName": "Salford Convenience Store",
+  "BusinessName": "Salford Convenience Store (Premier)",
   "BusinessType": "Retailers - other",
   "LocalAuthorityBusinessID": "4736",
   "BusinessTypeID": 4613,
@@ -17,8 +17,12 @@
   "AddressLine3": "Salford",
   "PostCode": "M6 5JA",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-17",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }

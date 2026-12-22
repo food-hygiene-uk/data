@@ -9,10 +9,12 @@
   "LocalAuthorityWebSite": "http://www.bedford.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehadmin@bedford.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.1154259",
+    "Longitude": "-0.4999902"
+  },
   "AddressLine1": "12-14 ST JOHNS STREET",
   "AddressLine3": "KEMPSTON",
-  "AddressLine4": "BEDFORD",
   "PostCode": "MK42 8EP",
   "SchemeType": "FHRS",
   "RatingValue": "5",

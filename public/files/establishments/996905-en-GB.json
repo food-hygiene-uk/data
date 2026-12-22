@@ -9,10 +9,12 @@
   "LocalAuthorityWebSite": "http://www.bedford.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehadmin@bedford.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.1277833",
+    "Longitude": "-0.5119557"
+  },
   "AddressLine1": "UNIT A ROMAN GATE",
   "AddressLine3": "GREAT DENHAM",
-  "AddressLine4": "BEDFORD",
   "PostCode": "MK40 4FU",
   "SchemeType": "FHRS",
   "RatingValue": "5",

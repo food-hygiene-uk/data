@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.slough.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodandsafety@slough.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "550 DUNDEE ROAD",
-  "AddressLine3": "SLOUGH",
-  "PostCode": "SL1 4JY",
+  "Geocode": {
+    "Latitude": "51.5274",
+    "Longitude": "-0.6306"
+  },
+  "AddressLine1": "550 Dundee Road",
+  "AddressLine3": "Slough",
+  "PostCode": "SL1 4JU",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

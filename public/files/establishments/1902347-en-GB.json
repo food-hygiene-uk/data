@@ -1,6 +1,6 @@
 {
   "FHRSID": 1902347,
-  "BusinessName": "The Local Cafe \\& Bakehouse",
+  "BusinessName": "The Local Cafe And Bakehouse",
   "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "25/00295/COM",
   "BusinessTypeID": 1,
@@ -13,14 +13,17 @@
     "Latitude": "51.5578536",
     "Longitude": "-0.72065"
   },
-  "AddressLine1": "Cork & Spice",
-  "AddressLine2": "3 Station Hill",
-  "AddressLine3": "Cookham",
-  "AddressLine4": "Maidenhead",
+  "AddressLine1": "3 Station Hill",
+  "AddressLine2": "Cookham",
+  "AddressLine3": "Maidenhead",
   "PostCode": "SL6 9BT",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-01",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 0
+  }
 }

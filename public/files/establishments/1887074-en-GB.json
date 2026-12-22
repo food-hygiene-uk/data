@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "https://www.northyorks.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "regsupport@northyorks.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "The East Riding St Hildas Street",
+  "Geocode": {
+    "Latitude": "54.18584264",
+    "Longitude": "-0.53317075"
+  },
+  "AddressLine1": "Sherburn Methodist Church St Hildas Street",
   "AddressLine4": "Malton",
   "PostCode": "YO17 8PG",
   "SchemeType": "FHRS",

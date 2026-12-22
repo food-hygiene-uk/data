@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.slough.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodandsafety@slough.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "234 BATH ROAD",
-  "AddressLine3": "SLOUGH",
-  "PostCode": "SL1 4EE",
+  "Geocode": {
+    "Latitude": "51.5167852",
+    "Longitude": "-0.6251532"
+  },
+  "AddressLine1": "234 Bath Road",
+  "AddressLine3": "Slough",
+  "PostCode": "SL1 4DX",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",
