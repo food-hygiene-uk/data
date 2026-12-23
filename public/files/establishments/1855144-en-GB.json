@@ -9,10 +9,14 @@
   "LocalAuthorityWebSite": "http://www.lancaster.gov.uk/foodratings",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodratings@lancaster.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Seatruck Ferries",
+  "Geocode": {
+    "Latitude": "54.0355174",
+    "Longitude": "-2.91556"
+  },
+  "AddressLine1": "CLDN Roro Ltd",
+  "AddressLine2": "North Quay",
   "AddressLine3": "Heysham Harbour",
-  "AddressLine4": "Morecambe",
+  "AddressLine4": "Heysham",
   "PostCode": "LA3 2XF",
   "SchemeType": "FHRS",
   "RatingValue": "5",

@@ -1,6 +1,6 @@
 {
   "FHRSID": 369103,
-  "BusinessName": "St George's Local",
+  "BusinessName": "Londis St George's Local",
   "BusinessType": "Retailers - supermarkets/hypermarkets",
   "LocalAuthorityBusinessID": "55345",
   "BusinessTypeID": 7840,
@@ -17,8 +17,12 @@
   "AddressLine3": "Plymouth",
   "PostCode": "PL2 1HS",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-09",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }

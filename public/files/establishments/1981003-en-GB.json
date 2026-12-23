@@ -7,7 +7,7 @@
   "LocalAuthorityCode": "163",
   "LocalAuthorityName": "Watford",
   "LocalAuthorityWebSite": "http://www.watford.gov.uk/foodhygieneratings",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "housingandwellbeing@watford.gov.uk",
   "RightToReply": "&lt;div&gt;\n\t1. All items on the schedule have been rectified within 24 hours&lt;/div&gt;\n&lt;div&gt;\n\t2. The establishment has been thoroughly cleaned and procedures are in place to ensure that cleanliness&lt;/div&gt;\n&lt;div&gt;\n\tis maintained.&lt;/div&gt;\n&lt;div&gt;\n\t3. A new management system has been implemented.&lt;/div&gt;\n&lt;div&gt;\n\t4.&amp;nbsp;Staff have been retrained&lt;/div&gt;\n&lt;div&gt;\n\t5. Monthly kitchen audits have been intoduced&lt;/div&gt;\n",
   "Geocode": {
@@ -20,8 +20,12 @@
   "AddressLine4": "Watford",
   "PostCode": "WD17 2UB",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "1",
+  "RatingKey": "fhrs_1_en-GB",
+  "RatingDate": "2026-11-17",
+  "Scores": {
+    "Hygiene": 10,
+    "Structural": 15,
+    "ConfidenceInManagement": 20
+  }
 }

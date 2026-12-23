@@ -1,13 +1,13 @@
 {
   "FHRSID": 1981688,
-  "BusinessName": "White Swan Restaurant",
+  "BusinessName": "White Swan",
   "BusinessType": "Hotel/bed & breakfast/guest house",
   "LocalAuthorityBusinessID": "26/00271/COMM",
   "BusinessTypeID": 7842,
   "LocalAuthorityCode": "406",
   "LocalAuthorityName": "Calderdale",
   "LocalAuthorityWebSite": "http://www.calderdale.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmental.health@calderdale.gov.uk",
   "Geocode": null,
   "AddressLine1": "The White Swan Hotel",
@@ -16,8 +16,12 @@
   "AddressLine4": "Calderdale",
   "PostCode": "HX1 1TS",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2026-12-01",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 10,
+    "ConfidenceInManagement": 5
+  }
 }

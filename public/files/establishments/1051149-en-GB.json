@@ -9,9 +9,13 @@
   "LocalAuthorityWebSite": "http://www.huntingdonshire.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food@huntingdonshire.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.3500923",
+    "Longitude": "-0.1216084"
+  },
   "AddressLine1": "Building 733 Raf Wyton Sawtry Way",
-  "AddressLine3": "Wyton",
+  "AddressLine2": "Wyton",
+  "AddressLine3": "Huntingdon",
   "AddressLine4": "Cambridgeshire",
   "SchemeType": "FHRS",
   "RatingValue": "5",

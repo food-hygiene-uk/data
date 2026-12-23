@@ -9,7 +9,14 @@
   "LocalAuthorityWebSite": "http://www.ipswich.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.safety@ipswich.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.050082",
+    "Longitude": "1.166812"
+  },
+  "AddressLine1": "1 Tye Road",
+  "AddressLine2": "Ipswich",
+  "AddressLine3": "Suffolk",
+  "PostCode": "IP3 0FJ",
   "SchemeType": "FHRS",
   "RatingValue": "AwaitingInspection",
   "RatingKey": "fhrs_awaitinginspection_en-GB",

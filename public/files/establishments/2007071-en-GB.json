@@ -9,11 +9,15 @@
   "LocalAuthorityWebSite": "https://www.westmorlandandfurness.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "commercial@westmorlandandfurness.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "54.0739302",
+    "Longitude": "-3.1740767"
+  },
+  "AddressLine1": "The Bosuns Locker",
   "AddressLine2": "Piel Street",
   "AddressLine3": "Roa Island",
   "AddressLine4": "Barrow-In-Furness",
-  "PostCode": "LA13 0QJ",
+  "PostCode": "LA13 0QG",
   "SchemeType": "FHRS",
   "RatingValue": "AwaitingInspection",
   "RatingKey": "fhrs_awaitinginspection_en-GB",

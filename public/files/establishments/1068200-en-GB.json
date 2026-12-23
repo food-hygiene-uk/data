@@ -9,7 +9,14 @@
   "LocalAuthorityWebSite": "http://www.bristol.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.safety@bristol.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "51.4658961",
+    "Longitude": "-2.5351315"
+  },
+  "AddressLine2": "23 Derwent Road",
+  "AddressLine3": "St George",
+  "AddressLine4": "Bristol",
+  "PostCode": "BS5 7SJ",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

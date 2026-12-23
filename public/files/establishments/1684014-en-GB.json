@@ -1,27 +1,30 @@
 {
   "FHRSID": 1684014,
-  "BusinessName": "Texaco Lees Road Filling Station",
+  "BusinessName": "Texaco Service Station (FOOD)",
   "BusinessType": "Retailers - other",
   "LocalAuthorityBusinessID": "03914/0004/2/000",
   "BusinessTypeID": 4613,
   "LocalAuthorityCode": "430",
   "LocalAuthorityName": "Tameside",
   "LocalAuthorityWebSite": "http://www.tameside.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmentalhealth@tameside.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Heron Petrol Station",
-  "AddressLine2": "Lees Road",
+  "Geocode": {
+    "Latitude": "53.501879",
+    "Longitude": "-2.0776756"
+  },
+  "AddressLine1": "Hurst Cross Service Station",
+  "AddressLine2": "2 Lees Road",
   "AddressLine3": "Ashton-under-lyne",
   "AddressLine4": "Tameside",
-  "PostCode": "OL6 9EQ",
+  "PostCode": "OL6 8DP",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2023-12-11",
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2026-11-17",
   "Scores": {
     "Hygiene": 5,
-    "Structural": 5,
-    "ConfidenceInManagement": 0
+    "Structural": 10,
+    "ConfidenceInManagement": 5
   }
 }

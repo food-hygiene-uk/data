@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "http://www.torbay.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.safety@torbay.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "18 Fore Street St Marychurch Torquay Devon",
+  "Geocode": {
+    "Latitude": "50.4819009",
+    "Longitude": "-3.5229785"
+  },
+  "AddressLine1": "18 Fore Street St Marychurch  Torquay",
   "PostCode": "TQ1 4LY",
   "SchemeType": "FHRS",
   "RatingValue": "5",

@@ -1,6 +1,6 @@
 {
   "FHRSID": 495823,
-  "BusinessName": "The White Hart Hotel",
+  "BusinessName": "Arkells AT The White Hart Hotel",
   "BusinessType": "Pub/bar/nightclub",
   "LocalAuthorityBusinessID": "12/00148/CP",
   "BusinessTypeID": 7843,
@@ -10,16 +10,21 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehteam@basingstoke.gov.uk",
   "Geocode": {
-    "Latitude": "51.230812",
-    "Longitude": "-1.338643"
+    "Latitude": "51.2302881",
+    "Longitude": "-1.3387379"
   },
-  "AddressLine1": "London Street",
-  "AddressLine2": "Whitchurch",
-  "AddressLine3": "Hampshire",
+  "AddressLine1": "The White Hart Hotel",
+  "AddressLine2": "London Street",
+  "AddressLine3": "Whitchurch",
+  "AddressLine4": "Hampshire",
   "PostCode": "RG28 7DN",
   "SchemeType": "FHRS",
-  "RatingValue": "4",
-  "RatingKey": "fhrs_4_en-GB",
-  "RatingDate": "2026-06-05",
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-30",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }

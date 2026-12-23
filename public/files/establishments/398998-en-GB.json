@@ -1,6 +1,6 @@
 {
   "FHRSID": 398998,
-  "BusinessName": "Aspire in the Community",
+  "BusinessName": "Voyage Care 1",
   "BusinessType": "Hospitals/Childcare/Caring Premises",
   "LocalAuthorityBusinessID": "91976",
   "BusinessTypeID": 5,
@@ -9,14 +9,16 @@
   "LocalAuthorityWebSite": "http://www.barnsley.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food@barnsley.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "53.56418",
+    "Longitude": "-1.451633"
+  },
+  "AddressLine2": "199 Burton Road",
+  "AddressLine4": "Monk Bretton",
+  "PostCode": "S71 2HQ",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2024-05-23",
-  "Scores": {
-    "Hygiene": 0,
-    "Structural": 0,
-    "ConfidenceInManagement": 5
-  }
+  "RatingValue": "AwaitingInspection",
+  "RatingKey": "fhrs_awaitinginspection_en-GB",
+  "RatingDate": null,
+  "Scores": null
 }
