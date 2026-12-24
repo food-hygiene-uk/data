@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "http://www.durham.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehcp@durham.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "GARDEN FARRM TANDOORI CARLINGFORD ROAD",
+  "Geocode": {
+    "Latitude": "54.8482743",
+    "Longitude": "-1.5830306"
+  },
+  "AddressLine1": "10 CARLINGFORD ROAD",
   "AddressLine3": "CHESTER-LE-STREET",
   "PostCode": "DH2 3EH",
   "SchemeType": "FHRS",

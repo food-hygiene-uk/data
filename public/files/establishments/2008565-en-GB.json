@@ -1,6 +1,6 @@
 {
   "FHRSID": 2008565,
-  "BusinessName": "Freestyle Soccer Academy Ltd",
+  "BusinessName": "Freestyle Wraparound Care At South End Infant School",
   "BusinessType": "Hospitals/Childcare/Caring Premises",
   "LocalAuthorityBusinessID": "26/00099/COM",
   "BusinessTypeID": 5,
@@ -15,8 +15,12 @@
   "AddressLine3": "Rushden",
   "PostCode": "NN10 9JU",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-09",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }

@@ -1,18 +1,25 @@
 {
   "FHRSID": 2006199,
   "BusinessName": "Hapus Hampers",
-  "BusinessType": "Manufacturers/packers",
+  "BusinessType": "Retailers - other",
   "LocalAuthorityBusinessID": "773416",
-  "BusinessTypeID": 7839,
+  "BusinessTypeID": 4613,
   "LocalAuthorityCode": "554",
   "LocalAuthorityName": "Gwynedd",
   "LocalAuthorityWebSite": "http://www.gwynedd.llyw.cymru",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "BwydaIechydaDiogelwch@gwynedd.llyw.cymru",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "53.2312053",
+    "Longitude": "-4.1168815"
+  },
+  "AddressLine1": "31 Ffordd Y Traeth",
+  "AddressLine3": "Bangor",
+  "AddressLine4": "Gwynedd",
+  "PostCode": "LL57 1DH",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_ratingawaited_cy-gb",
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_cy-gb",
   "RatingDate": null,
   "Scores": null
 }

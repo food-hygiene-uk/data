@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "http://www.durham.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehcp@durham.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "PHARMACY THE HEALTH CENTRE SAWMILLS LANE",
+  "Geocode": {
+    "Latitude": "54.7483375",
+    "Longitude": "-1.6290763"
+  },
+  "AddressLine1": "4 SAWMILLS LANE",
   "AddressLine3": "BRANDON",
-  "PostCode": "DH7 8NH",
+  "PostCode": "DH7 8BJ",
   "SchemeType": "FHRS",
   "RatingValue": "AwaitingInspection",
   "RatingKey": "fhrs_awaitinginspection_en-GB",

@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "http://www.durham.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehcp@durham.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "BAHADERS FISH AND CHIPS KYO ROAD",
+  "Geocode": {
+    "Latitude": "54.8635282",
+    "Longitude": "-1.7442857"
+  },
+  "AddressLine1": "1 KYO ROAD",
   "AddressLine3": "ANNFIELD PLAIN",
   "PostCode": "DH9 8SW",
   "SchemeType": "FHRS",

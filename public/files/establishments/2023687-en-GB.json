@@ -10,14 +10,18 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmental.health@newport.gov.uk",
   "Geocode": null,
-  "AddressLine1": "The Beaufort Community Centre",
+  "AddressLine1": "St Julians Community Learning And Library Centre",
   "AddressLine2": "Beaufort Road",
   "AddressLine3": "Newport",
   "AddressLine4": "South Wales",
   "PostCode": "NP19 7UB",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_ratingawaited_cy-gb",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_cy-gb",
+  "RatingDate": "2026-12-08",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 5,
+    "ConfidenceInManagement": 0
+  }
 }

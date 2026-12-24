@@ -1,6 +1,6 @@
 {
   "FHRSID": 2018498,
-  "BusinessName": "JCSS Pubs Limited",
+  "BusinessName": "Golden Lion",
   "BusinessType": "Pub/bar/nightclub",
   "LocalAuthorityBusinessID": "D6TEHY-4855PM-ED1JEC",
   "BusinessTypeID": 7843,
@@ -17,8 +17,12 @@
   "AddressLine3": "SEDGEFIELD",
   "PostCode": "TS21 3AU",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-21",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 5,
+    "ConfidenceInManagement": 0
+  }
 }

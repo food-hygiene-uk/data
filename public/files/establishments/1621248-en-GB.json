@@ -9,10 +9,14 @@
   "LocalAuthorityWebSite": "http://www.gwynedd.llyw.cymru",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "BwydaIechydaDiogelwch@gwynedd.llyw.cymru",
-  "Geocode": null,
-  "AddressLine1": "Fferm Boduan",
+  "Geocode": {
+    "Latitude": "52.9135886",
+    "Longitude": "-4.4925707"
+  },
+  "AddressLine1": "Caravan Fferm Boduan",
   "AddressLine3": "Boduan",
   "AddressLine4": "Gwynedd",
+  "PostCode": "LL53 6DR",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_cy-gb",

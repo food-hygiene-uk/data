@@ -9,17 +9,14 @@
   "LocalAuthorityWebSite": "http://www.rutland.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodandsafety@peterborough.gov.uk",
-  "Geocode": {
-    "Latitude": "52.6806746",
-    "Longitude": "-0.7409685"
-  },
-  "AddressLine2": "Flat 14 Northfield Court Maresfield Road",
-  "AddressLine3": "Barleythorpe",
-  "AddressLine4": "Oakham",
-  "PostCode": "LE15 7WN",
+  "Geocode": null,
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-21",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

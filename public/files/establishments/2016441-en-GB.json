@@ -1,6 +1,6 @@
 {
   "FHRSID": 2016441,
-  "BusinessName": "Children's residential home",
+  "BusinessName": "Lime Tree House (formerlyChildren's residential home)",
   "BusinessType": "Hospitals/Childcare/Caring Premises",
   "LocalAuthorityBusinessID": "07091",
   "BusinessTypeID": 5,
@@ -17,8 +17,12 @@
   "AddressLine3": "Reading",
   "PostCode": "RG1 5PG",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-19",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }

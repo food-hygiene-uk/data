@@ -9,11 +9,15 @@
   "LocalAuthorityWebSite": "http://www.gwynedd.llyw.cymru",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "BwydaIechydaDiogelwch@gwynedd.llyw.cymru",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "53.2329975",
+    "Longitude": "-4.01295"
+  },
   "AddressLine1": "Yr Hen Felin / Old Mill",
   "AddressLine2": "Abergwyngregyn",
   "AddressLine3": "Llanfairfechan",
   "AddressLine4": "Gwynedd",
+  "PostCode": "LL33 0LW",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_cy-gb",

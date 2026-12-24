@@ -9,11 +9,15 @@
   "LocalAuthorityWebSite": "http://www.rutland.gov.uk/",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodandsafety@peterborough.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.66838287",
+    "Longitude": "-0.59120799"
+  },
   "AddressLine1": "Methodist Church",
   "AddressLine2": "Main Street",
   "AddressLine3": "Empingham",
   "AddressLine4": "Oakham",
+  "PostCode": "LE15 8PR",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

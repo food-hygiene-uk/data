@@ -9,10 +9,14 @@
   "LocalAuthorityWebSite": "http://www.gwynedd.llyw.cymru",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "BwydaIechydaDiogelwch@gwynedd.llyw.cymru",
-  "Geocode": null,
-  "AddressLine1": "Caxton House 52 Stryd Fawr",
+  "Geocode": {
+    "Latitude": "53.121312",
+    "Longitude": "-4.1270034"
+  },
+  "AddressLine1": "Menter Fachwen Caxton House 52 Stryd Fawr",
   "AddressLine3": "Llanberis",
   "AddressLine4": "Gwynedd",
+  "PostCode": "LL55 4EU",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_cy-gb",

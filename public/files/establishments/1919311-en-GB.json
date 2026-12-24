@@ -9,8 +9,11 @@
   "LocalAuthorityWebSite": "http://www.liverpool.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmental.health@liverpool.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "4 Atlantic Pavilion Salthouse Quay",
+  "Geocode": {
+    "Latitude": "53.3999252",
+    "Longitude": "-2.9908971"
+  },
+  "AddressLine1": "4m 7m And 8m Atlantic Pavilion Salthouse Quay",
   "AddressLine3": "Liverpool",
   "PostCode": "L3 4AE",
   "SchemeType": "FHRS",
