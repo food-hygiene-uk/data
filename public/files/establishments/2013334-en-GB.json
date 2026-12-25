@@ -1,18 +1,28 @@
 {
   "FHRSID": 2013334,
-  "BusinessName": "Premier Leeholme convenience store",
+  "BusinessName": "Premier Leeholme Convenience Store",
   "BusinessType": "Retailers - other",
   "LocalAuthorityBusinessID": "PW8GG6-QZZRF3-3B2G0H",
   "BusinessTypeID": 4613,
   "LocalAuthorityCode": "706",
   "LocalAuthorityName": "Durham",
   "LocalAuthorityWebSite": "http://www.durham.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehcp@durham.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "54.6650492",
+    "Longitude": "-1.6218507"
+  },
+  "AddressLine1": "31 LEEHOLME ROAD",
+  "AddressLine3": "LEEHOLME",
+  "PostCode": "DL14 8HL",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2026-11-19",
+  "Scores": {
+    "Hygiene": 10,
+    "Structural": 5,
+    "ConfidenceInManagement": 5
+  }
 }

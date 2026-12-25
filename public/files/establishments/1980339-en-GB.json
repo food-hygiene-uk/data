@@ -9,10 +9,17 @@
   "LocalAuthorityWebSite": "http://www.eaststaffsbc.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "ehsupport@eaststaffsbc.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "52.8008658",
+    "Longitude": "-1.596501"
+  },
+  "AddressLine1": "5 Wetherel Road",
+  "AddressLine2": "Stapenhill",
+  "AddressLine3": "Burton upon Trent",
+  "PostCode": "DE15 9GW",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
+  "RatingValue": "Exempt",
+  "RatingKey": "fhrs_exempt_en-GB",
   "RatingDate": null,
   "Scores": null
 }

@@ -1,13 +1,13 @@
 {
   "FHRSID": 1562392,
-  "BusinessName": "Hot Pizza & Chicken",
+  "BusinessName": "Pizza Point",
   "BusinessType": "Takeaway/sandwich shop",
   "LocalAuthorityBusinessID": "153342",
   "BusinessTypeID": 7844,
   "LocalAuthorityCode": "871",
   "LocalAuthorityName": "Derby City",
   "LocalAuthorityWebSite": "http://www.derby.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmental.services@derby.gov.uk",
   "Geocode": {
     "Latitude": "52.9085724",
@@ -17,12 +17,12 @@
   "AddressLine3": "Derby",
   "PostCode": "DE23 6PY",
   "SchemeType": "FHRS",
-  "RatingValue": "1",
-  "RatingKey": "fhrs_1_en-GB",
-  "RatingDate": "2025-12-23",
+  "RatingValue": "3",
+  "RatingKey": "fhrs_3_en-GB",
+  "RatingDate": "2026-11-19",
   "Scores": {
-    "Hygiene": 15,
+    "Hygiene": 5,
     "Structural": 10,
-    "ConfidenceInManagement": 20
+    "ConfidenceInManagement": 10
   }
 }

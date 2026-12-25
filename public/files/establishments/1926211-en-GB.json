@@ -6,13 +6,20 @@
   "BusinessTypeID": 7844,
   "LocalAuthorityCode": "791",
   "LocalAuthorityName": "Comhairle nan Eilean Siar (Western Isles)",
-  "LocalAuthorityWebSite": "http://www.cne-siar.gov.uk/foodsafety/food-hygiene-scheme.asp",
+  "LocalAuthorityWebSite": "http://www.cne-siar.gov.uk/eh/food-safety",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "eh@cne-siar.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "57.1581924",
+    "Longitude": "-7.3704872"
+  },
+  "AddressLine1": "Burnside Filling Station Daliburgh",
+  "AddressLine2": "Isle Of South Uist",
+  "AddressLine3": "Lochboisdale",
+  "PostCode": "HS8 5SS",
   "SchemeType": "FHIS",
   "RatingValue": "Pass",
   "RatingKey": "fhis_pass_en-GB",
-  "RatingDate": "2023-05-26",
+  "RatingDate": "2026-11-04",
   "Scores": null
 }

@@ -6,13 +6,20 @@
   "BusinessTypeID": 7842,
   "LocalAuthorityCode": "791",
   "LocalAuthorityName": "Comhairle nan Eilean Siar (Western Isles)",
-  "LocalAuthorityWebSite": "http://www.cne-siar.gov.uk/foodsafety/food-hygiene-scheme.asp",
+  "LocalAuthorityWebSite": "http://www.cne-siar.gov.uk/eh/food-safety",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "eh@cne-siar.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "58.2207113",
+    "Longitude": "-6.3879367"
+  },
+  "AddressLine1": "5 Stewart Drive",
+  "AddressLine2": "Isle Of Lewis",
+  "AddressLine3": "Stornoway",
+  "PostCode": "HS1 2TU",
   "SchemeType": "FHIS",
   "RatingValue": "Pass",
   "RatingKey": "fhis_pass_en-GB",
-  "RatingDate": "2020-02-17",
+  "RatingDate": "2026-11-27",
   "Scores": null
 }
