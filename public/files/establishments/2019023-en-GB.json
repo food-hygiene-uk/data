@@ -1,13 +1,13 @@
 {
   "FHRSID": 2019023,
-  "BusinessName": "The Lngdale Tavern",
+  "BusinessName": "The Lingdale Tavern",
   "BusinessType": "Pub/bar/nightclub",
   "LocalAuthorityBusinessID": "80589",
   "BusinessTypeID": 7843,
   "LocalAuthorityCode": "860",
   "LocalAuthorityName": "Redcar and Cleveland",
   "LocalAuthorityWebSite": "http://www.redcar-cleveland.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food_team@redcar-cleveland.gov.uk",
   "Geocode": {
     "Latitude": "54.537408",
@@ -17,8 +17,12 @@
   "AddressLine3": "Lingdale",
   "PostCode": "TS12 3ED",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "3",
+  "RatingKey": "fhrs_3_en-GB",
+  "RatingDate": "2026-11-20",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 10,
+    "ConfidenceInManagement": 10
+  }
 }

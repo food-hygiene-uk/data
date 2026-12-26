@@ -1,29 +1,26 @@
 {
   "FHRSID": 1202830,
-  "BusinessName": "Sherazi Meat Ltd (Halal Butchers)",
+  "BusinessName": "Sherazi Meats",
   "BusinessType": "Retailers - other",
   "LocalAuthorityBusinessID": "159470",
   "BusinessTypeID": 4613,
   "LocalAuthorityCode": "403",
   "LocalAuthorityName": "Bolton",
   "LocalAuthorityWebSite": "http://www.bolton.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmental.health@bolton.gov.uk",
-  "Geocode": {
-    "Latitude": "53.5765075683594",
-    "Longitude": "-2.43255209922791"
-  },
-  "AddressLine1": "Unit A1 To A5",
+  "Geocode": null,
+  "AddressLine1": "Unit A2 A3 A4 A5 B2 C2 Fruit & Veg Hall",
   "AddressLine2": "Ashburner Street",
   "AddressLine3": "Bolton",
   "PostCode": "BL1 1TQ",
   "SchemeType": "FHRS",
-  "RatingValue": "2",
-  "RatingKey": "fhrs_2_en-GB",
-  "RatingDate": "2025-07-10",
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2026-11-20",
   "Scores": {
-    "Hygiene": 10,
-    "Structural": 15,
+    "Hygiene": 5,
+    "Structural": 5,
     "ConfidenceInManagement": 10
   }
 }
