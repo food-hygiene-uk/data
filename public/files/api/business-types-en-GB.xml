@@ -1,0 +1,170 @@
+<BusinessTypeCollection xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.Basic">
+  <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+    <link>
+      <href>https://api.ratings.food.gov.uk/businesstypes</href>
+      <rel>self</rel>
+    </link>
+  </links>
+  <meta xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+    <dataSource>API</dataSource>
+    <extractDate>2026-12-27T00:28:30.8798326+00:00</extractDate>
+    <itemCount>15</itemCount>
+    <pageNumber>1</pageNumber>
+    <pageSize>15</pageSize>
+    <returncode>OK</returncode>
+    <totalCount>15</totalCount>
+    <totalPages>1</totalPages>
+  </meta>
+  <businessTypes>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/-1</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>-1</BusinessTypeId>
+      <BusinessTypeName>All</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7</BusinessTypeId>
+      <BusinessTypeName>Distributors/Transporters</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7838</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7838</BusinessTypeId>
+      <BusinessTypeName>Farmers/growers</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/5</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>5</BusinessTypeId>
+      <BusinessTypeName>Hospitals/Childcare/Caring Premises</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7842</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7842</BusinessTypeId>
+      <BusinessTypeName>Hotel/bed &amp; breakfast/guest house</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/14</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>14</BusinessTypeId>
+      <BusinessTypeName>Importers/Exporters</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7839</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7839</BusinessTypeId>
+      <BusinessTypeName>Manufacturers/packers</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7846</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7846</BusinessTypeId>
+      <BusinessTypeName>Mobile caterer</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7841</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7841</BusinessTypeId>
+      <BusinessTypeName>Other catering premises</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7843</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7843</BusinessTypeId>
+      <BusinessTypeName>Pub/bar/nightclub</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/1</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>1</BusinessTypeId>
+      <BusinessTypeName>Restaurant/Cafe/Canteen</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/4613</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>4613</BusinessTypeId>
+      <BusinessTypeName>Retailers - other</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7840</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7840</BusinessTypeId>
+      <BusinessTypeName>Retailers - supermarkets/hypermarkets</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7845</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7845</BusinessTypeId>
+      <BusinessTypeName>School/college/university</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7844</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7844</BusinessTypeId>
+      <BusinessTypeName>Takeaway/sandwich shop</BusinessTypeName>
+    </businessType>
+  </businessTypes>
+</BusinessTypeCollection>

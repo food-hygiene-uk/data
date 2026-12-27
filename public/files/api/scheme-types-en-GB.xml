@@ -1,0 +1,27 @@
+<SchemeTypeCollection xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.Basic">
+  <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks"></links>
+  <meta xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+    <dataSource>API</dataSource>
+    <extractDate>0001-01-01T00:00:00</extractDate>
+    <itemCount>0</itemCount>
+    <pageNumber>1</pageNumber>
+    <pageSize>2</pageSize>
+    <returncode i:nil="true"></returncode>
+    <totalCount>2</totalCount>
+    <totalPages>1</totalPages>
+  </meta>
+  <schemeTypes>
+    <schemeType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks"></links>
+      <schemeTypeKey>FHRS</schemeTypeKey>
+      <schemeTypeName>Food Hygiene Rating Scheme</schemeTypeName>
+      <schemeTypeid>1</schemeTypeid>
+    </schemeType>
+    <schemeType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks"></links>
+      <schemeTypeKey>FHIS</schemeTypeKey>
+      <schemeTypeName>Food Hygiene Information System</schemeTypeName>
+      <schemeTypeid>2</schemeTypeid>
+    </schemeType>
+  </schemeTypes>
+</SchemeTypeCollection>

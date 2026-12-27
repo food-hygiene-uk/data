@@ -1,0 +1,163 @@
+<RatingCollection xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.Basic">
+  <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+    <link>
+      <href>https://api.ratings.food.gov.uk/ratings</href>
+      <rel>self</rel>
+    </link>
+  </links>
+  <meta xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+    <dataSource>API</dataSource>
+    <extractDate>2026-12-27T00:28:49.6202497+00:00</extractDate>
+    <itemCount>11</itemCount>
+    <pageNumber>1</pageNumber>
+    <pageSize>11</pageSize>
+    <returncode>OK</returncode>
+    <totalCount>11</totalCount>
+    <totalPages>1</totalPages>
+  </meta>
+  <ratings>
+    <rating>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/ratings/12</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <ratingId>12</ratingId>
+      <ratingKey>fhrs_5_cy-gb</ratingKey>
+      <ratingKeyName>5</ratingKeyName>
+      <ratingName>5</ratingName>
+      <schemeTypeId>1</schemeTypeId>
+    </rating>
+    <rating>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/ratings/11</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <ratingId>11</ratingId>
+      <ratingKey>fhrs_4_cy-gb</ratingKey>
+      <ratingKeyName>4</ratingKeyName>
+      <ratingName>4</ratingName>
+      <schemeTypeId>1</schemeTypeId>
+    </rating>
+    <rating>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/ratings/10</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <ratingId>10</ratingId>
+      <ratingKey>fhrs_3_cy-gb</ratingKey>
+      <ratingKeyName>3</ratingKeyName>
+      <ratingName>3</ratingName>
+      <schemeTypeId>1</schemeTypeId>
+    </rating>
+    <rating>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/ratings/9</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <ratingId>9</ratingId>
+      <ratingKey>fhrs_2_cy-gb</ratingKey>
+      <ratingKeyName>2</ratingKeyName>
+      <ratingName>2</ratingName>
+      <schemeTypeId>1</schemeTypeId>
+    </rating>
+    <rating>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/ratings/8</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <ratingId>8</ratingId>
+      <ratingKey>fhrs_1_cy-gb</ratingKey>
+      <ratingKeyName>1</ratingKeyName>
+      <ratingName>1</ratingName>
+      <schemeTypeId>1</schemeTypeId>
+    </rating>
+    <rating>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/ratings/7</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <ratingId>7</ratingId>
+      <ratingKey>fhrs_0_cy-gb</ratingKey>
+      <ratingKeyName>0</ratingKeyName>
+      <ratingName>0</ratingName>
+      <schemeTypeId>1</schemeTypeId>
+    </rating>
+    <rating>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/ratings/6</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <ratingId>6</ratingId>
+      <ratingKey>fhis_pass_en-gb</ratingKey>
+      <ratingKeyName>Pass</ratingKeyName>
+      <ratingName>Pasio</ratingName>
+      <schemeTypeId>2</schemeTypeId>
+    </rating>
+    <rating>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/ratings/4</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <ratingId>4</ratingId>
+      <ratingKey>fhis_improvement_required_en-gb</ratingKey>
+      <ratingKeyName>ImprovementRequired</ratingKeyName>
+      <ratingName>Angen Gwella</ratingName>
+      <schemeTypeId>2</schemeTypeId>
+    </rating>
+    <rating>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/ratings/2</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <ratingId>2</ratingId>
+      <ratingKey>fhis_awaiting_publication_en-gb</ratingKey>
+      <ratingKeyName>AwaitingPublication</ratingKeyName>
+      <ratingName>Heb ei Gyhoeddi</ratingName>
+      <schemeTypeId>2</schemeTypeId>
+    </rating>
+    <rating>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/ratings/1</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <ratingId>1</ratingId>
+      <ratingKey>fhis_awaiting_inspection_en-gb</ratingKey>
+      <ratingKeyName>AwaitingInspection</ratingKeyName>
+      <ratingName>Aros am Arolygiad</ratingName>
+      <schemeTypeId>2</schemeTypeId>
+    </rating>
+    <rating>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/ratings/3</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <ratingId>3</ratingId>
+      <ratingKey>fhis_exempt_en-gb</ratingKey>
+      <ratingKeyName>Exempt</ratingKeyName>
+      <ratingName>Wedi&apos;i Eithrio</ratingName>
+      <schemeTypeId>2</schemeTypeId>
+    </rating>
+  </ratings>
+</RatingCollection>

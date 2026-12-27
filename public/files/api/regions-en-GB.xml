@@ -1,0 +1,164 @@
+<RegionCollection xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.Basic">
+  <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+    <link>
+      <href>https://api.ratings.food.gov.uk/regions</href>
+      <rel>self</rel>
+    </link>
+  </links>
+  <meta xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+    <dataSource>API</dataSource>
+    <extractDate>2026-12-27T00:28:34.2202243+00:00</extractDate>
+    <itemCount>12</itemCount>
+    <pageNumber>1</pageNumber>
+    <pageSize>12</pageSize>
+    <returncode>OK</returncode>
+    <totalCount>12</totalCount>
+    <totalPages>1</totalPages>
+  </meta>
+  <regions>
+    <region>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>/regions/1</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code>E</code>
+      <id>1</id>
+      <name>East Counties</name>
+      <nameKey>East Counties</nameKey>
+    </region>
+    <region>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>/regions/2</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code>EM</code>
+      <id>2</id>
+      <name>East Midlands</name>
+      <nameKey>East Midlands</nameKey>
+    </region>
+    <region>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>/regions/3</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code>LDN</code>
+      <id>3</id>
+      <name>London</name>
+      <nameKey>London</nameKey>
+    </region>
+    <region>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>/regions/4</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code>NE</code>
+      <id>4</id>
+      <name>North East</name>
+      <nameKey>North East</nameKey>
+    </region>
+    <region>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>/regions/5</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code>NW</code>
+      <id>5</id>
+      <name>North West</name>
+      <nameKey>North West</nameKey>
+    </region>
+    <region>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>/regions/6</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code>SE</code>
+      <id>6</id>
+      <name>South East</name>
+      <nameKey>South East</nameKey>
+    </region>
+    <region>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>/regions/7</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code>SW</code>
+      <id>7</id>
+      <name>South West</name>
+      <nameKey>South West</nameKey>
+    </region>
+    <region>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>/regions/8</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code>WM</code>
+      <id>8</id>
+      <name>West Midlands</name>
+      <nameKey>West Midlands</nameKey>
+    </region>
+    <region>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>/regions/9</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code>YH</code>
+      <id>9</id>
+      <name>Yorkshire and Humberside</name>
+      <nameKey>Yorkshire and Humberside</nameKey>
+    </region>
+    <region>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>/regions/10</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code>NI</code>
+      <id>10</id>
+      <name>Northern Ireland</name>
+      <nameKey>Northern Ireland</nameKey>
+    </region>
+    <region>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>/regions/11</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code>SC</code>
+      <id>11</id>
+      <name>Scotland</name>
+      <nameKey>Scotland</nameKey>
+    </region>
+    <region>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>/regions/12</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code>WA</code>
+      <id>12</id>
+      <name>Wales</name>
+      <nameKey>Wales</nameKey>
+    </region>
+  </regions>
+</RegionCollection>

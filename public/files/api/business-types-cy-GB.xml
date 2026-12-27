@@ -1,0 +1,170 @@
+<BusinessTypeCollection xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.Basic">
+  <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+    <link>
+      <href>https://api.ratings.food.gov.uk/businesstypes</href>
+      <rel>self</rel>
+    </link>
+  </links>
+  <meta xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+    <dataSource>API</dataSource>
+    <extractDate>2026-12-27T00:28:47.3901447+00:00</extractDate>
+    <itemCount>15</itemCount>
+    <pageNumber>1</pageNumber>
+    <pageSize>15</pageSize>
+    <returncode>OK</returncode>
+    <totalCount>15</totalCount>
+    <totalPages>1</totalPages>
+  </meta>
+  <businessTypes>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/-1</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>-1</BusinessTypeId>
+      <BusinessTypeName>Pob un</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7846</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7846</BusinessTypeId>
+      <BusinessTypeName>Arlwywr Symudol</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/1</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>1</BusinessTypeId>
+      <BusinessTypeName>Bwyty/Caffi/Ffreutur</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7</BusinessTypeId>
+      <BusinessTypeName>Dosbarthwyr/Cludwyr</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7838</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7838</BusinessTypeId>
+      <BusinessTypeName>Ffermwyr/tyfwyr</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7839</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7839</BusinessTypeId>
+      <BusinessTypeName>Gweithgynhyrchwyr/Pecynnwyr</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7842</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7842</BusinessTypeId>
+      <BusinessTypeName>Gwesty/gwely a brecwast/ty llety</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7840</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7840</BusinessTypeId>
+      <BusinessTypeName>Manwerthwyr – archfarchnad/goruwchfarchnad</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/4613</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>4613</BusinessTypeId>
+      <BusinessTypeName>Manwerthwyr bwyd eraill</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/14</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>14</BusinessTypeId>
+      <BusinessTypeName>Mewnforwyr/Allforwyr</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7841</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7841</BusinessTypeId>
+      <BusinessTypeName>Safleoedd arlwyo eraill</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7844</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7844</BusinessTypeId>
+      <BusinessTypeName>Siop tecawê/siop frechdanau</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7843</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7843</BusinessTypeId>
+      <BusinessTypeName>Tafarn/bar/clwb nos</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/5</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>5</BusinessTypeId>
+      <BusinessTypeName>Ysbytai/Safleoedd gofalu a gofal plant</BusinessTypeName>
+    </businessType>
+    <businessType>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/businesstypes/7845</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <BusinessTypeId>7845</BusinessTypeId>
+      <BusinessTypeName>Ysgol/coleg / prifysgol</BusinessTypeName>
+    </businessType>
+  </businessTypes>
+</BusinessTypeCollection>

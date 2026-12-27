@@ -1,0 +1,68 @@
+<CountryCollection xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.Basic">
+  <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+    <link>
+      <href>https://api.ratings.food.gov.uk/countries</href>
+      <rel>self</rel>
+    </link>
+  </links>
+  <meta xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+    <dataSource>API</dataSource>
+    <extractDate>2026-12-27T00:28:48.5051671+00:00</extractDate>
+    <itemCount>4</itemCount>
+    <pageNumber>1</pageNumber>
+    <pageSize>4</pageSize>
+    <returncode>OK</returncode>
+    <totalCount>4</totalCount>
+    <totalPages>1</totalPages>
+  </meta>
+  <countries>
+    <country>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/countries/1</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code></code>
+      <id>1</id>
+      <name>Lloegr</name>
+      <nameKey>England</nameKey>
+    </country>
+    <country>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/countries/2</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code></code>
+      <id>2</id>
+      <name>Gogledd lwerddon</name>
+      <nameKey>Northern Ireland</nameKey>
+    </country>
+    <country>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/countries/3</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code></code>
+      <id>3</id>
+      <name>Yr Alban</name>
+      <nameKey>Scotland</nameKey>
+    </country>
+    <country>
+      <links xmlns="http://schemas.datacontract.org/2004/07/FHRS.Model.MetaLinks">
+        <link>
+          <href>https://api.ratings.food.gov.uk/countries/4</href>
+          <rel>self</rel>
+        </link>
+      </links>
+      <code></code>
+      <id>4</id>
+      <name>Cymru</name>
+      <nameKey>Wales</nameKey>
+    </country>
+  </countries>
+</CountryCollection>
