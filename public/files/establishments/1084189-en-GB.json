@@ -7,7 +7,7 @@
   "LocalAuthorityCode": "326",
   "LocalAuthorityName": "Crawley",
   "LocalAuthorityWebSite": "http://www.crawley.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "foodandsafety@crawley.gov.uk",
   "Geocode": {
     "Latitude": "51.096923",
@@ -19,12 +19,12 @@
   "AddressLine4": "Crawley",
   "PostCode": "RH11 9BQ",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2024-10-01",
+  "RatingValue": "4",
+  "RatingKey": "fhrs_4_en-GB",
+  "RatingDate": "2026-11-24",
   "Scores": {
     "Hygiene": 0,
-    "Structural": 5,
-    "ConfidenceInManagement": 5
+    "Structural": 10,
+    "ConfidenceInManagement": 0
   }
 }

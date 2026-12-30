@@ -1,6 +1,6 @@
 {
   "FHRSID": 1994318,
-  "BusinessName": "MammaCheFame",
+  "BusinessName": "Flavours by Fulvia",
   "BusinessType": "Other catering premises",
   "LocalAuthorityBusinessID": "9105233",
   "BusinessTypeID": 7841,
@@ -11,8 +11,12 @@
   "LocalAuthorityEmailAddress": "ehealth@easthants.gov.uk",
   "Geocode": null,
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-15",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }
