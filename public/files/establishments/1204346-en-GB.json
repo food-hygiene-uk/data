@@ -9,7 +9,14 @@
   "LocalAuthorityWebSite": "http://www.newforest.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "hygiene.rating@nfdc.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "50.7744837",
+    "Longitude": "-1.6573198"
+  },
+  "AddressLine1": "BURWOOD",
+  "AddressLine2": "ST JOHNS ROAD",
+  "AddressLine3": "NEW MILTON",
+  "PostCode": "BH25 5SB",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",

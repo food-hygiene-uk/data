@@ -1,9 +1,9 @@
 {
   "FHRSID": 1986899,
   "BusinessName": "Waitrose",
-  "BusinessType": "Retailers - other",
+  "BusinessType": "Retailers - supermarkets/hypermarkets",
   "LocalAuthorityBusinessID": "26/00604/COMM",
-  "BusinessTypeID": 4613,
+  "BusinessTypeID": 7840,
   "LocalAuthorityCode": "502",
   "LocalAuthorityName": "Barnet",
   "LocalAuthorityWebSite": "http://www.barnet.gov.uk/",
@@ -13,11 +13,15 @@
     "Latitude": "51.5576722",
     "Longitude": "-0.2160524"
   },
-  "AddressLine1": "194 Cricklewood Broadway",
+  "AddressLine1": "194 Cricklewood Broadway London",
   "PostCode": "NW2 3BN",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-28",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

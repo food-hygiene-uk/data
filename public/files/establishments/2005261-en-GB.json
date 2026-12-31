@@ -1,6 +1,6 @@
 {
   "FHRSID": 2005261,
-  "BusinessName": "Holroyd Howe @ Northampton High School",
+  "BusinessName": "Holroyd Howe",
   "BusinessType": "School/college/university",
   "LocalAuthorityBusinessID": "PI/000103853",
   "BusinessTypeID": 7845,
@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "https://www.westnorthants.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "EnvironmentalHealth@westnorthants.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Holroyd Howe @ High School Newport Pagnell Road",
-  "AddressLine2": "Hardingstone",
+  "Geocode": {
+    "Latitude": "52.2095737",
+    "Longitude": "-0.8878007"
+  },
+  "AddressLine1": "Northampton High School For Girls Newport Pagnell Road",
   "AddressLine3": "Northampton",
+  "AddressLine4": "West Northamptonshire",
   "PostCode": "NN4 6UU",
   "SchemeType": "FHRS",
   "RatingValue": "5",

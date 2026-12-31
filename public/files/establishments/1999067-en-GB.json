@@ -10,14 +10,18 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "FoodSafety@barnet.gov.uk",
   "Geocode": {
-    "Latitude": "51.5910625",
-    "Longitude": "-0.1689715"
+    "Latitude": "51.591042",
+    "Longitude": "-0.169039"
   },
-  "AddressLine1": "Holy Trinity Church Of England Primary School Eagans Close",
+  "AddressLine1": "Holy Trinity Church Of England Primary School  Eagans Close London",
   "PostCode": "N2 8GA",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-21",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

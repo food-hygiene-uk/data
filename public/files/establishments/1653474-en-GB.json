@@ -7,7 +7,7 @@
   "LocalAuthorityCode": "299",
   "LocalAuthorityName": "Ipswich",
   "LocalAuthorityWebSite": "http://www.ipswich.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.safety@ipswich.gov.uk",
   "Geocode": {
     "Latitude": "52.0588558",
@@ -18,8 +18,12 @@
   "AddressLine3": "Suffolk",
   "PostCode": "IP1 3DZ",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2023-12-07",
-  "Scores": null
+  "RatingValue": "1",
+  "RatingKey": "fhrs_1_en-GB",
+  "RatingDate": "2026-12-02",
+  "Scores": {
+    "Hygiene": 10,
+    "Structural": 15,
+    "ConfidenceInManagement": 20
+  }
 }

@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "https://www.westnorthants.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "EnvironmentalHealth@westnorthants.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "@ Nationwide Administration Centre Kings Park Road",
-  "AddressLine2": "Moulton Park",
+  "Geocode": {
+    "Latitude": "52.2746468",
+    "Longitude": "-0.87659657"
+  },
+  "AddressLine1": "Nationwide Kings Park Road",
   "AddressLine3": "Northampton",
+  "AddressLine4": "West Northamptonshire",
   "PostCode": "NN3 6NW",
   "SchemeType": "FHRS",
   "RatingValue": "5",

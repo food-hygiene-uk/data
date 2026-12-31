@@ -10,14 +10,18 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "FoodSafety@barnet.gov.uk",
   "Geocode": {
-    "Latitude": "51.5578016",
-    "Longitude": "-0.2157971"
+    "Latitude": "51.5576722",
+    "Longitude": "-0.2160524"
   },
-  "AddressLine1": "194-196 Cricklewood Broadway",
+  "AddressLine1": "194 Cricklewood Broadway London",
   "PostCode": "NW2 3BN",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-11-28",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

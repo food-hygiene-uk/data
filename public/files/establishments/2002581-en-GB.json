@@ -1,6 +1,6 @@
 {
   "FHRSID": 2002581,
-  "BusinessName": "Impact Food Group @ Abbey CE Junior Academy",
+  "BusinessName": "Impact Food Group",
   "BusinessType": "Other catering premises",
   "LocalAuthorityBusinessID": "9102985",
   "BusinessTypeID": 7841,
@@ -15,8 +15,12 @@
   "AddressLine4": "West Northamptonshire",
   "PostCode": "NN11 4GD",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-01",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 5,
+    "ConfidenceInManagement": 0
+  }
 }

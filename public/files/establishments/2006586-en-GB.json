@@ -1,9 +1,9 @@
 {
   "FHRSID": 2006586,
   "BusinessName": "European's Welfare Association CIC (Food Bank)",
-  "BusinessType": "Other catering premises",
+  "BusinessType": "Distributors/Transporters",
   "LocalAuthorityBusinessID": "Cx14602",
-  "BusinessTypeID": 7841,
+  "BusinessTypeID": 7,
   "LocalAuthorityCode": "423",
   "LocalAuthorityName": "Sandwell",
   "LocalAuthorityWebSite": "http://www.sandwell.gov.uk/foodratings",
@@ -17,8 +17,12 @@
   "AddressLine4": "West Bromwich",
   "PostCode": "B70 9LG",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-16",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 5
+  }
 }

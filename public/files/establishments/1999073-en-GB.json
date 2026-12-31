@@ -13,11 +13,15 @@
     "Latitude": "51.6051425",
     "Longitude": "-0.1879049"
   },
-  "AddressLine1": "148 Ballards Lane",
+  "AddressLine1": "148 Ballards Lane London",
   "PostCode": "N3 2PA",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "5",
+  "RatingKey": "fhrs_5_en-GB",
+  "RatingDate": "2026-12-05",
+  "Scores": {
+    "Hygiene": 0,
+    "Structural": 0,
+    "ConfidenceInManagement": 0
+  }
 }

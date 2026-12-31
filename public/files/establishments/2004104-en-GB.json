@@ -1,6 +1,6 @@
 {
   "FHRSID": 2004104,
-  "BusinessName": "Costa @ Next",
+  "BusinessName": "Costa at Next",
   "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "PI/000082643",
   "BusinessTypeID": 1,
@@ -9,10 +9,13 @@
   "LocalAuthorityWebSite": "https://www.westnorthants.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "EnvironmentalHealth@westnorthants.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Costa @ Next Fairground Way",
-  "AddressLine2": "Riverside Park",
-  "AddressLine3": "A45 Northampton",
+  "Geocode": {
+    "Latitude": "52.2422687",
+    "Longitude": "-0.8386471"
+  },
+  "AddressLine1": "Units A2a And A3a 8 - 12 Fairground Way",
+  "AddressLine3": "Northampton",
+  "AddressLine4": "West Northamptonshire",
   "PostCode": "NN3 9HU",
   "SchemeType": "FHRS",
   "RatingValue": "5",

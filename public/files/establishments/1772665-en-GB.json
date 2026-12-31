@@ -7,7 +7,7 @@
   "LocalAuthorityCode": "201",
   "LocalAuthorityName": "Pendle",
   "LocalAuthorityWebSite": "http://www.pendle.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "environmental.food@pendle.gov.uk",
   "Geocode": {
     "Latitude": "53.852987",
@@ -19,12 +19,12 @@
   "AddressLine4": "Colne",
   "PostCode": "BB8 9FJ",
   "SchemeType": "FHRS",
-  "RatingValue": "5",
-  "RatingKey": "fhrs_5_en-GB",
-  "RatingDate": "2024-11-25",
+  "RatingValue": "2",
+  "RatingKey": "fhrs_2_en-GB",
+  "RatingDate": "2026-12-02",
   "Scores": {
-    "Hygiene": 0,
-    "Structural": 0,
+    "Hygiene": 15,
+    "Structural": 5,
     "ConfidenceInManagement": 5
   }
 }

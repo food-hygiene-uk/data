@@ -10,14 +10,18 @@
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "FoodSafety@barnet.gov.uk",
   "Geocode": {
-    "Latitude": "51.5870976",
-    "Longitude": "-0.2504766"
+    "Latitude": "51.587362",
+    "Longitude": "-0.250905"
   },
-  "AddressLine1": "18 Varley Parade The Hyde",
+  "AddressLine1": "Varley Parade  The Hyde London",
   "PostCode": "NW9 6RR",
   "SchemeType": "FHRS",
-  "RatingValue": "AwaitingInspection",
-  "RatingKey": "fhrs_awaitinginspection_en-GB",
-  "RatingDate": null,
-  "Scores": null
+  "RatingValue": "3",
+  "RatingKey": "fhrs_3_en-GB",
+  "RatingDate": "2026-12-02",
+  "Scores": {
+    "Hygiene": 5,
+    "Structural": 10,
+    "ConfidenceInManagement": 10
+  }
 }

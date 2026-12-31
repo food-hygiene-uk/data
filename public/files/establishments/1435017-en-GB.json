@@ -9,7 +9,14 @@
   "LocalAuthorityWebSite": "http://www.newforest.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "hygiene.rating@nfdc.gov.uk",
-  "Geocode": null,
+  "Geocode": {
+    "Latitude": "50.867395650343",
+    "Longitude": "-1.40420764821695"
+  },
+  "AddressLine1": "SOUTHAMPTON ROAD",
+  "AddressLine2": "HYTHE",
+  "AddressLine3": "SOUTHAMPTON",
+  "PostCode": "SO45 5AA",
   "SchemeType": "FHRS",
   "RatingValue": "5",
   "RatingKey": "fhrs_5_en-GB",
