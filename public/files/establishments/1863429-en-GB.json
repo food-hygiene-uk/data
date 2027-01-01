@@ -1,6 +1,6 @@
 {
   "FHRSID": 1863429,
-  "BusinessName": "OCS Food Co",
+  "BusinessName": "Angell Hill Food Co @ Lidl Luton",
   "BusinessType": "Restaurant/Cafe/Canteen",
   "LocalAuthorityBusinessID": "178061",
   "BusinessTypeID": 1,
@@ -9,11 +9,14 @@
   "LocalAuthorityWebSite": "http://www.centralbedfordshire.gov.uk",
   "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "env.health@centralbedfordshire.gov.uk",
-  "Geocode": null,
-  "AddressLine1": "Woodside Link",
-  "AddressLine2": "Houghton Regis",
-  "AddressLine3": "Dunstable",
-  "AddressLine4": "Beds",
+  "Geocode": {
+    "Latitude": "51.9150275",
+    "Longitude": "-0.4900251"
+  },
+  "AddressLine1": "Lidl Regional Distribution Centre",
+  "AddressLine2": "Woodside Link",
+  "AddressLine3": "Houghton Regis",
+  "AddressLine4": "Dunstable",
   "PostCode": "LU5 5AY",
   "SchemeType": "FHRS",
   "RatingValue": "5",

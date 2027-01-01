@@ -7,7 +7,7 @@
   "LocalAuthorityCode": "420",
   "LocalAuthorityName": "Rotherham",
   "LocalAuthorityWebSite": "http://www.rotherham.gov.uk",
-  "NewRatingPending": true,
+  "NewRatingPending": false,
   "LocalAuthorityEmailAddress": "food.health&safety@rotherham.gov.uk",
   "Geocode": null,
   "AddressLine2": "14 Bridgegate",
@@ -15,12 +15,12 @@
   "AddressLine4": "Rotherham",
   "PostCode": "S60 1PQ",
   "SchemeType": "FHRS",
-  "RatingValue": "1",
-  "RatingKey": "fhrs_1_en-GB",
-  "RatingDate": "2024-12-19",
+  "RatingValue": "3",
+  "RatingKey": "fhrs_3_en-GB",
+  "RatingDate": "2026-12-10",
   "Scores": {
-    "Hygiene": 10,
-    "Structural": 5,
-    "ConfidenceInManagement": 20
+    "Hygiene": 5,
+    "Structural": 10,
+    "ConfidenceInManagement": 10
   }
 }
